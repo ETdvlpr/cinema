@@ -130,16 +130,6 @@
    "status": "skipped_amharic"
   }
  },
- "antivehe": {
-  "first_seen": "2026-10-30T16:33:56+00:00",
-  "last_seen": "2026-10-30T16:33:56+00:00",
-  "thumbnail": {
-   "image": "films/antivehe.jpg",
-   "post_url": "https://t.me/alem_cinema/2337",
-   "posted_at": "2026-10-30T16:33:56+00:00"
-  },
-  "title": "Antivehe"
- },
  "antivih": {
   "first_seen": "2026-11-01T16:53:30+00:00",
   "last_seen": "2026-11-02T18:58:54+03:00",
@@ -149,6 +139,19 @@
    "posted_at": "2026-11-01T16:53:30+00:00"
   },
   "title": "Antivih",
+  "tmdb": {
+   "status": "skipped_amharic"
+  }
+ },
+ "arso": {
+  "first_seen": "2026-11-29T19:08:48+00:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
+  "thumbnail": {
+   "image": "films/arso.jpg",
+   "post_url": "https://t.me/alem_cinema/2365",
+   "posted_at": "2026-11-29T19:08:48+00:00"
+  },
+  "title": "Arso",
   "tmdb": {
    "status": "skipped_amharic"
   }
@@ -204,33 +207,17 @@
    "status": "none"
   }
  },
- "backrooms": {
-  "first_seen": "2026-10-25T20:01:01+00:00",
-  "last_seen": "2026-10-30T15:59:04+03:00",
+ "balochenamanboch": {
+  "first_seen": "2026-11-29T19:08:48+00:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
-   "image": "films/backrooms.jpg",
-   "post_url": "https://t.me/chewatacinema/78",
-   "posted_at": "2026-10-28T17:42:57+00:00"
+   "image": "films/balochenamanboch.jpg",
+   "post_url": "https://t.me/alem_cinema/2365",
+   "posted_at": "2026-11-29T19:08:48+00:00"
   },
-  "title": "Backrooms",
+  "title": "Baloch ena Manboch",
   "tmdb": {
-   "backdrop_path": "/dqmMWNWfLnExDRpMtIMqI97GQFR.jpg",
-   "certification": "R",
-   "checked_at": "2026-10-25T23:53:26+03:00",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "id": 1083381,
-   "overview": "A strange doorway appears in the basement of a furniture showroom.",
-   "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-   "rating": 7.0,
-   "release_date": "2026-05-27",
-   "runtime": 111,
-   "status": "matched",
-   "title": "Backrooms",
-   "trailer_youtube_key": "0HjdiohVOik"
+   "status": "skipped_amharic"
   }
  },
  "balochenamistoch": {
@@ -295,18 +282,33 @@
    "status": "none"
   }
  },
- "chelseavsmanutd": {
-  "first_seen": "2026-10-28T17:42:57+00:00",
-  "last_seen": "2026-10-30T15:59:04+03:00",
+ "clayface": {
+  "first_seen": "2026-11-29T18:09:36+00:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
-   "image": "films/chelseavsmanutd.jpg",
-   "post_url": "https://t.me/chewatacinema/78",
-   "posted_at": "2026-10-28T17:42:57+00:00"
+   "image": "films/clayface.jpg",
+   "post_url": "https://t.me/GastCinema/4921",
+   "posted_at": "2026-11-29T18:09:36+00:00"
   },
-  "title": "Chelsea vs Man Utd",
+  "title": "CLAYFACE",
   "tmdb": {
-   "checked_at": "2026-10-29T01:37:43+03:00",
-   "status": "none"
+   "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "certification": "R",
+   "checked_at": "2026-11-29T23:34:08+03:00",
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Science Fiction"
+   ],
+   "id": 1400940,
+   "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+   "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+   "rating": 7.4,
+   "release_date": "2026-10-19",
+   "runtime": 109,
+   "status": "matched",
+   "title": "Clayface",
+   "trailer_youtube_key": "OGO4Mqvo3jI"
   }
  },
  "codegeasslelouchoftheresurrection": {
@@ -374,26 +376,6 @@
   "tmdb": {
    "status": "skipped_amharic"
   }
- },
- "dawit": {
-  "first_seen": "2026-10-30T16:33:56+00:00",
-  "last_seen": "2026-10-30T16:33:56+00:00",
-  "thumbnail": {
-   "image": "films/dawit.jpg",
-   "post_url": "https://t.me/alem_cinema/2337",
-   "posted_at": "2026-10-30T16:33:56+00:00"
-  },
-  "title": "Dawit"
- },
- "debzeze": {
-  "first_seen": "2026-10-30T16:33:56+00:00",
-  "last_seen": "2026-10-30T16:33:56+00:00",
-  "thumbnail": {
-   "image": "films/debzeze.jpg",
-   "post_url": "https://t.me/alem_cinema/2337",
-   "posted_at": "2026-10-30T16:33:56+00:00"
-  },
-  "title": "Debzeze"
  },
  "desey": {
   "first_seen": "2026-11-15T17:10:29+00:00",
@@ -472,7 +454,7 @@
  },
  "ebenezer": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/ebenezer.jpg",
    "post_url": "https://t.me/Century_Cinema/2365",
@@ -550,40 +532,13 @@
    "status": "skipped_amharic"
   }
  },
- "fall2deadpoint": {
-  "first_seen": "2026-10-15T20:27:14+00:00",
-  "last_seen": "2026-10-30T15:59:04+03:00",
-  "thumbnail": {
-   "image": "films/fall2deadpoint.jpg",
-   "post_url": "https://t.me/chewatacinema/78",
-   "posted_at": "2026-10-28T17:42:57+00:00"
-  },
-  "title": "Fall 2 Deadpoint",
-  "tmdb": {
-   "backdrop_path": "/yBDxqDB29kpH9VojTytjGWBgmdJ.jpg",
-   "certification": "PG-13",
-   "checked_at": "2026-10-16T00:25:26+03:00",
-   "genres": [
-    "Thriller"
-   ],
-   "id": 1101412,
-   "overview": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
-   "poster_path": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
-   "rating": 7.3,
-   "release_date": "2026-09-01",
-   "runtime": 98,
-   "status": "matched",
-   "title": "Fall 2: Deadpoint",
-   "trailer_youtube_key": "Rsztt5qDj_A"
-  }
- },
  "fockerinlaw": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/fockerinlaw.jpg",
-   "post_url": "https://t.me/GastCinema/4915",
-   "posted_at": "2026-11-27T18:22:42+00:00"
+   "post_url": "https://t.me/GastCinema/4921",
+   "posted_at": "2026-11-29T18:09:36+00:00"
   },
   "title": "FOCKER IN-LAW",
   "tmdb": {
@@ -607,11 +562,11 @@
  },
  "forgottenisland": {
   "first_seen": "2026-10-27T18:51:13+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/forgottenisland.jpg",
-   "post_url": "https://t.me/GastCinema/4915",
-   "posted_at": "2026-11-27T18:22:42+00:00"
+   "post_url": "https://t.me/GastCinema/4921",
+   "posted_at": "2026-11-29T18:09:36+00:00"
   },
   "title": "FORGOTTEN ISLAND",
   "tmdb": {
@@ -685,6 +640,19 @@
    "status": "skipped_amharic"
   }
  },
+ "gushign": {
+  "first_seen": "2026-11-29T19:08:48+00:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
+  "thumbnail": {
+   "image": "films/gushign.jpg",
+   "post_url": "https://t.me/alem_cinema/2365",
+   "posted_at": "2026-11-29T19:08:48+00:00"
+  },
+  "title": "Gushign",
+  "tmdb": {
+   "status": "skipped_amharic"
+  }
+ },
  "gushn": {
   "first_seen": "2026-11-08T18:09:04+00:00",
   "last_seen": "2026-11-11T22:38:11+03:00",
@@ -700,7 +668,7 @@
  },
  "guzon": {
   "first_seen": "2026-11-26T16:40:52+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/guzon.jpg",
    "post_url": "https://t.me/alem_cinema/2361",
@@ -741,11 +709,11 @@
  },
  "hexed": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/hexed.jpg",
-   "post_url": "https://t.me/GastCinema/4915",
-   "posted_at": "2026-11-27T18:22:42+00:00"
+   "post_url": "https://t.me/GastCinema/4921",
+   "posted_at": "2026-11-29T18:09:36+00:00"
   },
   "title": "HEXED",
   "tmdb": {
@@ -772,11 +740,11 @@
  },
  "howtorobabank": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/howtorobabank.jpg",
-   "post_url": "https://t.me/GastCinema/4915",
-   "posted_at": "2026-11-27T18:22:42+00:00"
+   "post_url": "https://t.me/GastCinema/4921",
+   "posted_at": "2026-11-29T18:09:36+00:00"
   },
   "title": "HOW TO ROB A BANK",
   "tmdb": {
@@ -798,16 +766,6 @@
    "title": "How to Rob a Bank",
    "trailer_youtube_key": "ORxw68y3lyw"
   }
- },
- "huletfet": {
-  "first_seen": "2026-10-30T16:33:56+00:00",
-  "last_seen": "2026-10-30T16:33:56+00:00",
-  "thumbnail": {
-   "image": "films/huletfet.jpg",
-   "post_url": "https://t.me/alem_cinema/2337",
-   "posted_at": "2026-10-30T16:33:56+00:00"
-  },
-  "title": "Hulet Fet"
  },
  "huletfit": {
   "first_seen": "2026-10-15T18:09:49+00:00",
@@ -841,6 +799,19 @@
    "posted_at": "2026-11-01T14:04:00+00:00"
   },
   "title": "Ice Age 6"
+ },
+ "ilfitnyam": {
+  "first_seen": "2026-11-29T19:08:48+00:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
+  "thumbnail": {
+   "image": "films/ilfitnyam.jpg",
+   "post_url": "https://t.me/alem_cinema/2365",
+   "posted_at": "2026-11-29T19:08:48+00:00"
+  },
+  "title": "Ilfitnyam",
+  "tmdb": {
+   "status": "skipped_amharic"
+  }
  },
  "jumanji": {
   "first_seen": "2026-11-01T14:04:00+00:00",
@@ -880,7 +851,7 @@
  },
  "kiknenteyeqechignlinager": {
   "first_seen": "2026-11-26T16:40:52+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/kiknenteyeqechignlinager.jpg",
    "post_url": "https://t.me/alem_cinema/2361",
@@ -893,7 +864,7 @@
  },
  "labora": {
   "first_seen": "2026-11-26T16:40:52+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/labora.jpg",
    "post_url": "https://t.me/alem_cinema/2361",
@@ -906,7 +877,7 @@
  },
  "laboro": {
   "first_seen": "2026-11-27T16:16:13+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/laboro.jpg",
    "post_url": "https://t.me/Century_Cinema/2365",
@@ -962,7 +933,7 @@
  },
  "manchestercityvsarsenal": {
   "first_seen": "2026-11-28T00:20:26+03:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "title": "Manchester City VS Arsenal",
   "tmdb": {
    "checked_at": "2026-11-28T00:20:26+03:00",
@@ -1005,85 +976,6 @@
   "tmdb": {
    "checked_at": "2026-11-27T11:38:14+03:00",
    "status": "none"
-  }
- },
- "maneniyawaltawekeme": {
-  "first_seen": "2026-10-30T16:33:56+00:00",
-  "last_seen": "2026-10-30T16:33:56+00:00",
-  "thumbnail": {
-   "image": "films/maneniyawaltawekeme.jpg",
-   "post_url": "https://t.me/alem_cinema/2337",
-   "posted_at": "2026-10-30T16:33:56+00:00"
-  },
-  "title": "Maneniyaw Altawekeme"
- },
- "manyawewasatawaki": {
-  "first_seen": "2026-10-26T07:02:13+00:00",
-  "last_seen": "2026-10-29T16:05:41+03:00",
-  "thumbnail": {
-   "image": "films/manyawewasatawaki.jpg",
-   "post_url": "https://t.me/alem_cinema/2331",
-   "posted_at": "2026-10-26T07:02:13+00:00"
-  },
-  "title": "Manyawew Asatawaki",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
- "masterplan": {
-  "first_seen": "2026-10-25T20:01:01+00:00",
-  "last_seen": "2026-10-30T15:59:04+03:00",
-  "thumbnail": {
-   "image": "films/masterplan.jpg",
-   "post_url": "https://t.me/chewatacinema/78",
-   "posted_at": "2026-10-28T17:42:57+00:00"
-  },
-  "title": "Masterplan",
-  "tmdb": {
-   "backdrop_path": "/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
-   "certification": "R",
-   "checked_at": "2026-10-25T23:53:26+03:00",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "id": 1561726,
-   "overview": "When a legendary thief sets his sights on the Mona Lisa, he recruits two young strangers to help him before revealing they are long-lost siblings… and oh yes, by the way, he is their father. Thrown into a chaotic reunion they never asked for, this new family must learn to work together — and try not to kill each other — if they want any chance at pulling off the heist of the century.",
-   "poster_path": "/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
-   "rating": 7.0,
-   "release_date": "2026-10-16",
-   "runtime": 110,
-   "status": "matched",
-   "title": "Masterplan",
-   "trailer_youtube_key": "gc0t8AfMP6k"
-  }
- },
- "matchbox": {
-  "first_seen": "2026-10-18T19:45:32+00:00",
-  "last_seen": "2026-10-30T15:59:04+03:00",
-  "thumbnail": {
-   "image": "films/matchbox.jpg",
-   "post_url": "https://t.me/chewatacinema/78",
-   "posted_at": "2026-10-28T17:42:57+00:00"
-  },
-  "title": "Matchbox",
-  "tmdb": {
-   "backdrop_path": "/vAroLszBrRHVgRbIU9tNOEQIuWe.jpg",
-   "certification": null,
-   "checked_at": "2026-10-18T23:46:25+03:00",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "id": 1631887,
-   "overview": "Matchbox follows John, a young white-collar worker trapped in a cycle of exhaustion, pressure, and quiet dread as he struggles through a late night of unfinished work. Seeking relief from the relentless glow of deadlines and expectations, he turns to a familiar coping ritual, only to find that the small escape he relies on begins to unravel the world around him. As the night darkens, ordinary spaces feel unfamiliar, time seems to slip, and what once offered comfort starts to demand attention in return.",
-   "poster_path": "/9jldgwqF3fwr027N6NRoU8NBanB.jpg",
-   "rating": null,
-   "release_date": "2026-02-13",
-   "runtime": 4,
-   "status": "matched",
-   "title": "Matchbox",
-   "trailer_youtube_key": "YWn5sOikGgs"
   }
  },
  "modelcitizen": {
@@ -1152,16 +1044,6 @@
    "title": "Obsession",
    "trailer_youtube_key": "gMC8kkwbIQQ"
   }
- },
- "qenzelele": {
-  "first_seen": "2026-10-30T16:33:56+00:00",
-  "last_seen": "2026-10-30T16:33:56+00:00",
-  "thumbnail": {
-   "image": "films/qenzelele.jpg",
-   "post_url": "https://t.me/alem_cinema/2337",
-   "posted_at": "2026-10-30T16:33:56+00:00"
-  },
-  "title": "Qen Zelele"
  },
  "qenzerafi": {
   "first_seen": "2026-10-04T15:31:57+00:00",
@@ -1290,11 +1172,11 @@
  },
  "spidermanbrandnewday": {
   "first_seen": "2026-10-05T21:21:37+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/spidermanbrandnewday.jpg",
-   "post_url": "https://t.me/GastCinema/4915",
-   "posted_at": "2026-11-27T18:22:42+00:00"
+   "post_url": "https://t.me/GastCinema/4921",
+   "posted_at": "2026-11-29T18:09:36+00:00"
   },
   "title": "SPIDER MAN: BRAND NEW DAY",
   "tmdb": {
@@ -1386,23 +1268,9 @@
   },
   "title": "The Avengers"
  },
- "theawakeningeldespertar": {
-  "first_seen": "2026-10-28T17:42:57+00:00",
-  "last_seen": "2026-10-29T16:05:41+03:00",
-  "thumbnail": {
-   "image": "films/theawakeningeldespertar.jpg",
-   "post_url": "https://t.me/chewatacinema/78",
-   "posted_at": "2026-10-28T17:42:57+00:00"
-  },
-  "title": "The Awakening (El Despertar)",
-  "tmdb": {
-   "checked_at": "2026-10-29T01:37:43+03:00",
-   "status": "none"
-  }
- },
  "thebeast": {
   "first_seen": "2026-11-15T19:30:08+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/thebeast.jpg",
    "post_url": "https://t.me/GastCinema/4915",
@@ -1466,34 +1334,6 @@
    "status": "matched",
    "title": "The Dog Stars",
    "trailer_youtube_key": "cmzVY1goqwQ"
-  }
- },
- "thefix": {
-  "first_seen": "2026-10-25T20:01:01+00:00",
-  "last_seen": "2026-10-29T16:05:41+03:00",
-  "thumbnail": {
-   "image": "films/thefix.jpg",
-   "post_url": "https://t.me/chewatacinema/78",
-   "posted_at": "2026-10-28T17:42:57+00:00"
-  },
-  "title": "The Fix",
-  "tmdb": {
-   "backdrop_path": "/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
-   "certification": "R",
-   "checked_at": "2026-10-25T23:53:26+03:00",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "id": 1228834,
-   "overview": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war-torn ex-CIA operatives set out to Tehran to take down a life-changing score.",
-   "poster_path": "/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg",
-   "rating": 6.3,
-   "release_date": "2026-09-10",
-   "runtime": 142,
-   "status": "matched",
-   "title": "The Fix",
-   "trailer_youtube_key": "NYC0v8xqQdM"
   }
  },
  "thelastsunrise": {
@@ -1582,11 +1422,11 @@
  },
  "theodyssey": {
   "first_seen": "2026-10-04T14:56:09+00:00",
-  "last_seen": "2026-11-28T10:52:44+03:00",
+  "last_seen": "2026-11-29T23:34:08+03:00",
   "thumbnail": {
    "image": "films/theodyssey.jpg",
-   "post_url": "https://t.me/GastCinema/4915",
-   "posted_at": "2026-11-27T18:22:42+00:00"
+   "post_url": "https://t.me/GastCinema/4921",
+   "posted_at": "2026-11-29T18:09:36+00:00"
   },
   "title": "THE ODYSSEY",
   "tmdb": {
