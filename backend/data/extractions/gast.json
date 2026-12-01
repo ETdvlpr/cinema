@@ -1,24 +1,8 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-11-30T11:28:27+03:00",
+ "last_checked": "2026-12-01T05:11:14+03:00",
  "last_error": null,
  "posters": {
-  "4850-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-10-31T15:36:27+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-latest",
-   "notes": "Promotional poster for Dune: Part Three without any screening times or schedule.",
-   "post_id": 4850,
-   "post_url": "https://t.me/GastCinema/4850",
-   "posted_at": "2026-10-31T11:10:22+00:00",
-   "processed_at": "2026-10-31T15:36:27+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "4851-0": {
    "attempts": 1,
    "error": null,
@@ -7671,6 +7655,38 @@
     }
    ],
    "status": "ok"
+  },
+  "4923-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-01T05:11:37+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "The image is a promotional poster for Avengers: Doomsday and does not contain a screening schedule.",
+   "post_id": 4923,
+   "post_url": "https://t.me/GastCinema/4923",
+   "posted_at": "2026-11-30T10:07:09+00:00",
+   "processed_at": "2026-12-01T05:11:37+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
+  },
+  "4924-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-01T05:11:16+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "The image is a promotional fan-made poster for Avengers: Doomsday, not a cinema schedule.",
+   "post_id": 4924,
+   "post_url": "https://t.me/GastCinema/4924",
+   "posted_at": "2026-11-30T10:56:14+00:00",
+   "processed_at": "2026-12-01T05:11:16+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   }
  }
 }
