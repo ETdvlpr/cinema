@@ -117,19 +117,6 @@
    "status": "skipped_amharic"
   }
  },
- "antivih": {
-  "first_seen": "2026-11-01T16:53:30+00:00",
-  "last_seen": "2026-11-02T18:58:54+03:00",
-  "thumbnail": {
-   "image": "films/antivih.jpg",
-   "post_url": "https://t.me/alem_cinema/2339",
-   "posted_at": "2026-11-01T16:53:30+00:00"
-  },
-  "title": "Antivih",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "arso": {
   "first_seen": "2026-11-29T19:08:48+00:00",
   "last_seen": "2026-12-01T05:11:14+03:00",
@@ -145,7 +132,7 @@
  },
  "asfanshom": {
   "first_seen": "2026-12-01T13:04:28+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/asfanshom.jpg",
    "post_url": "https://t.me/alem_cinema/2369",
@@ -275,13 +262,13 @@
  },
  "clayface": {
   "first_seen": "2026-11-29T18:09:36+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/clayface.jpg",
-   "post_url": "https://t.me/Century_Cinema/2366",
-   "posted_at": "2026-11-30T10:34:40+00:00"
+   "post_url": "https://t.me/GastCinema/4927",
+   "posted_at": "2026-12-02T18:41:02+00:00"
   },
-  "title": "CLAYFACE",
+  "title": "Clayface",
   "tmdb": {
    "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
    "certification": "R",
@@ -355,19 +342,6 @@
    "trailer_youtube_key": "H-43VeYGiPM"
   }
  },
- "dalayt": {
-  "first_seen": "2026-11-01T16:53:30+00:00",
-  "last_seen": "2026-11-02T18:58:54+03:00",
-  "thumbnail": {
-   "image": "films/dalayt.jpg",
-   "post_url": "https://t.me/alem_cinema/2339",
-   "posted_at": "2026-11-01T16:53:30+00:00"
-  },
-  "title": "Dalayt",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "desey": {
   "first_seen": "2026-11-15T17:10:29+00:00",
   "last_seen": "2026-11-19T10:29:11+03:00",
@@ -403,19 +377,6 @@
    "posted_at": "2026-11-08T18:09:04+00:00"
   },
   "title": "Dolovia",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
- "dolovichi": {
-  "first_seen": "2026-11-01T16:53:30+00:00",
-  "last_seen": "2026-11-02T18:58:54+03:00",
-  "thumbnail": {
-   "image": "films/dolovichi.jpg",
-   "post_url": "https://t.me/alem_cinema/2339",
-   "posted_at": "2026-11-01T16:53:30+00:00"
-  },
-  "title": "Dolovichi",
   "tmdb": {
    "status": "skipped_amharic"
   }
@@ -515,13 +476,13 @@
  },
  "fockerinlaw": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/fockerinlaw.jpg",
-   "post_url": "https://t.me/Century_Cinema/2366",
-   "posted_at": "2026-11-30T10:34:40+00:00"
+   "post_url": "https://t.me/GastCinema/4927",
+   "posted_at": "2026-12-02T18:41:02+00:00"
   },
-  "title": "FOCKER IN-LAW",
+  "title": "Focker In-Law",
   "tmdb": {
    "backdrop_path": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
    "certification": "PG-13",
@@ -543,13 +504,13 @@
  },
  "forgottenisland": {
   "first_seen": "2026-10-27T18:51:13+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/forgottenisland.jpg",
-   "post_url": "https://t.me/chewatacinema/94",
-   "posted_at": "2026-11-30T07:26:38+00:00"
+   "post_url": "https://t.me/GastCinema/4927",
+   "posted_at": "2026-12-02T18:41:02+00:00"
   },
-  "title": "FORGOTTEN ISLAND",
+  "title": "Forgotten Island",
   "tmdb": {
    "backdrop_path": "/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
    "certification": "PG",
@@ -703,13 +664,13 @@
  },
  "hexed": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/hexed.jpg",
-   "post_url": "https://t.me/Century_Cinema/2366",
-   "posted_at": "2026-11-30T10:34:40+00:00"
+   "post_url": "https://t.me/GastCinema/4927",
+   "posted_at": "2026-12-02T18:41:02+00:00"
   },
-  "title": "HEXED",
+  "title": "Hexed",
   "tmdb": {
    "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
    "certification": "PG",
@@ -734,13 +695,13 @@
  },
  "howtorobabank": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/howtorobabank.jpg",
-   "post_url": "https://t.me/Century_Cinema/2366",
-   "posted_at": "2026-11-30T10:34:40+00:00"
+   "post_url": "https://t.me/GastCinema/4927",
+   "posted_at": "2026-12-02T18:41:02+00:00"
   },
-  "title": "HOW TO ROB A BANK",
+  "title": "How to Rob a Bank",
   "tmdb": {
    "backdrop_path": "/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
    "certification": "R",
@@ -825,7 +786,7 @@
  },
  "labor": {
   "first_seen": "2026-12-01T13:04:28+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/labor.jpg",
    "post_url": "https://t.me/alem_cinema/2369",
@@ -865,7 +826,7 @@
  },
  "loveofyourlife": {
   "first_seen": "2026-10-15T20:27:14+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/loveofyourlife.jpg",
    "post_url": "https://t.me/chewatacinema/94",
@@ -1077,7 +1038,7 @@
  },
  "residentevil": {
   "first_seen": "2026-10-05T15:00:04+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/residentevil.jpg",
    "post_url": "https://t.me/chewatacinema/94",
@@ -1117,15 +1078,29 @@
    "status": "skipped_amharic"
   }
  },
+ "spidermanbrandnewbrandnewday": {
+  "first_seen": "2026-12-02T15:00:05+00:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
+  "thumbnail": {
+   "image": "films/spidermanbrandnewbrandnewday.jpg",
+   "post_url": "https://t.me/garadmulticinema/488",
+   "posted_at": "2026-12-02T15:00:05+00:00"
+  },
+  "title": "Spider-Man: (Brand New) Brand New Day",
+  "tmdb": {
+   "checked_at": "2026-12-03T10:27:43+03:00",
+   "status": "none"
+  }
+ },
  "spidermanbrandnewday": {
   "first_seen": "2026-10-05T21:21:37+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/spidermanbrandnewday.jpg",
-   "post_url": "https://t.me/GastCinema/4921",
-   "posted_at": "2026-11-29T18:09:36+00:00"
+   "post_url": "https://t.me/GastCinema/4927",
+   "posted_at": "2026-12-02T18:41:02+00:00"
   },
-  "title": "SPIDER MAN: BRAND NEW DAY",
+  "title": "Spider Man: Brand New Day",
   "tmdb": {
    "backdrop_path": "/eSvYccJm5ejJXFtJTqM2dIqrhK7.jpg",
    "certification": "PG-13",
@@ -1217,7 +1192,7 @@
  },
  "thebeast": {
   "first_seen": "2026-11-15T19:30:08+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/thebeast.jpg",
    "post_url": "https://t.me/chewatacinema/94",
@@ -1369,13 +1344,13 @@
  },
  "theodyssey": {
   "first_seen": "2026-10-04T14:56:09+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
+  "last_seen": "2026-12-03T10:27:43+03:00",
   "thumbnail": {
    "image": "films/theodyssey.jpg",
-   "post_url": "https://t.me/Century_Cinema/2366",
-   "posted_at": "2026-11-30T10:34:40+00:00"
+   "post_url": "https://t.me/GastCinema/4927",
+   "posted_at": "2026-12-02T18:41:02+00:00"
   },
-  "title": "THE ODYSSEY",
+  "title": "The Odyssey",
   "tmdb": {
    "backdrop_path": "/nVBzWBqHTB3XD0iqWiJLfKLo5fq.jpg",
    "certification": "R",
@@ -1437,19 +1412,6 @@
    "status": "skipped_amharic"
   }
  },
- "tseday": {
-  "first_seen": "2026-10-26T07:02:13+00:00",
-  "last_seen": "2026-11-02T18:58:54+03:00",
-  "thumbnail": {
-   "image": "films/tseday.jpg",
-   "post_url": "https://t.me/alem_cinema/2339",
-   "posted_at": "2026-11-01T16:53:30+00:00"
-  },
-  "title": "Tseday",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "tsehay": {
   "first_seen": "2026-10-24T10:42:47+00:00",
   "last_seen": "2026-11-26T11:23:36+03:00",
@@ -1499,19 +1461,6 @@
    "status": "matched",
    "title": "Verity",
    "trailer_youtube_key": "xdPMKhjMSFs"
-  }
- },
- "wengelgnaadaltowal": {
-  "first_seen": "2026-11-01T16:53:30+00:00",
-  "last_seen": "2026-11-02T18:58:54+03:00",
-  "thumbnail": {
-   "image": "films/wengelgnaadaltowal.jpg",
-   "post_url": "https://t.me/alem_cinema/2339",
-   "posted_at": "2026-11-01T16:53:30+00:00"
-  },
-  "title": "Wengelgna Adaltowal",
-  "tmdb": {
-   "status": "skipped_amharic"
   }
  },
  "wengelnyaasatweledo": {
