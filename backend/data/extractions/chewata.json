@@ -1,8 +1,58 @@
 {
  "cinema_id": "chewata",
- "last_checked": "2026-12-03T10:27:43+03:00",
+ "last_checked": "2026-12-04T23:53:22+03:00",
  "last_error": null,
  "posters": {
+  "100-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-05T00:04:43+03:00",
+   "image": "posters/chewata/100-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "Football match schedule listing Premier League matches.",
+   "post_id": 100,
+   "post_url": "https://t.me/chewatacinema/100",
+   "posted_at": "2026-12-04T07:16:58+00:00",
+   "processed_at": "2026-12-05T00:04:43+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 1.0,
+     "date": "2026-12-05",
+     "film_title": "Chelsea vs Liverpool",
+     "film_title_latin": "Chelsea vs Liverpool",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-05",
+     "film_title": "Manchester United vs Coventry City",
+     "film_title_latin": "Manchester United vs Coventry City",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-06",
+     "film_title": "Tottenham vs Arsenal",
+     "film_title_latin": "Tottenham vs Arsenal",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:30"
+    }
+   ],
+   "status": "ok"
+  },
   "82-0": {
    "attempts": 1,
    "error": null,
@@ -1327,6 +1377,18 @@
     }
    ],
    "status": "ok"
+  },
+  "97-0": {
+   "attempts": 0,
+   "error": "all models over quota or overloaded; last error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "first_attempt_at": "2026-12-05T00:04:55+03:00",
+   "image": "posters/chewata/97-0.jpg",
+   "index": 0,
+   "post_id": 97,
+   "post_url": "https://t.me/chewatacinema/97",
+   "posted_at": "2026-12-03T20:06:09+00:00",
+   "processed_at": "2026-12-05T00:04:55+03:00",
+   "status": "error"
   }
  }
 }
