@@ -1,24 +1,8 @@
 {
  "cinema_id": "century",
- "last_checked": "2026-12-05T10:50:57+03:00",
+ "last_checked": "2026-12-05T23:32:19+03:00",
  "last_error": null,
  "posters": {
-  "2349-0": {
-   "attempts": 2,
-   "error": null,
-   "first_attempt_at": "2026-11-05T22:59:39+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "The image is a promotional poster for a single film screening (Parasite) rather than a multi-film schedule.",
-   "post_id": 2349,
-   "post_url": "https://t.me/Century_Cinema/2349",
-   "posted_at": "2026-11-05T16:45:51+00:00",
-   "processed_at": "2026-11-07T09:25:24+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "2350-0": {
    "attempts": 1,
    "error": null,
@@ -2844,6 +2828,22 @@
     }
    ],
    "status": "ok"
+  },
+  "2371-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-05T23:32:21+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "The image is a promotional poster for Avengers: Doomsday featuring Doctor Doom, not a cinema showtime schedule.",
+   "post_id": 2371,
+   "post_url": "https://t.me/Century_Cinema/2371",
+   "posted_at": "2026-12-05T18:04:23+00:00",
+   "processed_at": "2026-12-05T23:32:21+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   }
  }
 }
