@@ -1,6 +1,6 @@
 {
  "cinema_id": "alem",
- "last_checked": "2026-12-04T23:53:22+03:00",
+ "last_checked": "2026-12-05T10:50:57+03:00",
  "last_error": null,
  "posters": {
   "2341-0": {
@@ -3730,7 +3730,7 @@
    "post_id": 2371,
    "post_url": "https://t.me/alem_cinema/2371",
    "posted_at": "2026-12-03T17:40:51+00:00",
-   "processed_at": "2026-12-05T00:05:12+03:00",
+   "processed_at": "2026-12-05T10:51:22+03:00",
    "status": "error"
   }
  }

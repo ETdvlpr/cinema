@@ -1,6 +1,6 @@
 {
  "cinema_id": "century",
- "last_checked": "2026-12-04T23:53:22+03:00",
+ "last_checked": "2026-12-05T10:50:57+03:00",
  "last_error": null,
  "posters": {
   "2349-0": {
@@ -2444,16 +2444,197 @@
    "status": "not_schedule"
   },
   "2368-0": {
-   "attempts": 0,
-   "error": "all models over quota or overloaded; last error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "attempts": 1,
+   "error": null,
    "first_attempt_at": "2026-12-03T10:28:30+03:00",
    "image": "posters/century/2368-0.jpg",
    "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": null,
    "post_id": 2368,
    "post_url": "https://t.me/Century_Cinema/2368",
    "posted_at": "2026-12-02T16:11:36+00:00",
-   "processed_at": "2026-12-05T00:05:40+03:00",
-   "status": "error"
+   "processed_at": "2026-12-05T10:51:36+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 0.95,
+     "date": "2026-12-03",
+     "film_title": "THE ODYSSEY",
+     "film_title_latin": "THE ODYSSEY",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "16:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-04",
+     "film_title": "THE ODYSSEY",
+     "film_title_latin": "THE ODYSSEY",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "16:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-03",
+     "film_title": "SPIDER-MAN: BRAND NEW DAY",
+     "film_title_latin": "SPIDER-MAN: BRAND NEW DAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-04",
+     "film_title": "SPIDER-MAN: BRAND NEW DAY",
+     "film_title_latin": "SPIDER-MAN: BRAND NEW DAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-03",
+     "film_title": "FOCKER IN-LAW",
+     "film_title_latin": "FOCKER IN-LAW",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "19:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-04",
+     "film_title": "FOCKER IN-LAW",
+     "film_title_latin": "FOCKER IN-LAW",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "19:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-03",
+     "film_title": "HEXED",
+     "film_title_latin": "HEXED",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "15:45"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-04",
+     "film_title": "HEXED",
+     "film_title_latin": "HEXED",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "15:45"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-03",
+     "film_title": "EBENEZER",
+     "film_title_latin": "EBENEZER",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "12:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-04",
+     "film_title": "EBENEZER",
+     "film_title_latin": "EBENEZER",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "12:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-03",
+     "film_title": "HOW TO ROB A BANK",
+     "film_title_latin": "HOW TO ROB A BANK",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "19:45"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-04",
+     "film_title": "HOW TO ROB A BANK",
+     "film_title_latin": "HOW TO ROB A BANK",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "19:45"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-03",
+     "film_title": "CLAYFACE",
+     "film_title_latin": "CLAYFACE",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-04",
+     "film_title": "CLAYFACE",
+     "film_title_latin": "CLAYFACE",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-03",
+     "film_title": "LABORO",
+     "film_title_latin": "LABORO",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-04",
+     "film_title": "LABORO",
+     "film_title_latin": "LABORO",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    }
+   ],
+   "status": "ok"
   },
   "2369-0": {
    "attempts": 1,
