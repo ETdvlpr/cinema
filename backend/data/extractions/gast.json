@@ -1,6 +1,6 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-12-05T23:32:19+03:00",
+ "last_checked": "2026-12-06T10:38:05+03:00",
  "last_error": null,
  "posters": {
   "4874-0": {
@@ -7126,6 +7126,22 @@
    "post_url": "https://t.me/GastCinema/4935",
    "posted_at": "2026-12-05T06:52:22+00:00",
    "processed_at": "2026-12-05T10:50:59+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
+  },
+  "4936-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-06T10:38:06+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": "Countdown promo image ('11 DAYS TO GO') for Avengers: Doomsday without screening times.",
+   "post_id": 4936,
+   "post_url": "https://t.me/GastCinema/4936",
+   "posted_at": "2026-12-06T07:05:56+00:00",
+   "processed_at": "2026-12-06T10:38:06+03:00",
    "rejected": [],
    "showtimes": [],
    "status": "not_schedule"
