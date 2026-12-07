@@ -1,6 +1,6 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-12-06T23:34:45+03:00",
+ "last_checked": "2026-12-07T11:18:20+03:00",
  "last_error": null,
  "posters": {
   "4877-0": {
@@ -7382,6 +7382,22 @@
     }
    ],
    "status": "ok"
+  },
+  "4940-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-07T11:18:22+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "The image is a promotional countdown poster, not a showtime schedule.",
+   "post_id": 4940,
+   "post_url": "https://t.me/GastCinema/4940",
+   "posted_at": "2026-12-07T07:11:32+00:00",
+   "processed_at": "2026-12-07T11:18:22+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   }
  }
 }
