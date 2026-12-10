@@ -1,46 +1,8 @@
 {
  "cinema_id": "alem",
- "last_checked": "2026-12-10T06:06:38+03:00",
+ "last_checked": "2026-12-11T01:50:30+03:00",
  "last_error": null,
  "posters": {
-  "2345-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-10T22:45:42+03:00",
-   "image": "posters/alem/2345-0.jpg",
-   "index": 0,
-   "model": "gemini-flash-latest",
-   "notes": null,
-   "post_id": 2345,
-   "post_url": "https://t.me/alem_cinema/2345",
-   "posted_at": "2026-11-10T14:59:32+00:00",
-   "processed_at": "2026-11-10T22:45:42+03:00",
-   "rejected": [
-    {
-     "raw": {
-      "confidence": 0.95,
-      "date_calendar": "unknown",
-      "day": null,
-      "film_title": "ጉሽን",
-      "film_title_latin": "Gushen",
-      "format": null,
-      "hall": null,
-      "hour": 12,
-      "language": null,
-      "minute": 0,
-      "month": null,
-      "period": "unknown",
-      "price_birr": null,
-      "time_clock": "ethiopian",
-      "weekday": "sunday",
-      "year": null
-     },
-     "reason": "missing date"
-    }
-   ],
-   "showtimes": [],
-   "status": "unreadable"
-  },
   "2346-0": {
    "attempts": 2,
    "error": null,
@@ -3317,6 +3279,287 @@
    ],
    "showtimes": [],
    "status": "unreadable"
+  },
+  "2377-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-11T01:51:55+03:00",
+   "image": "posters/alem/2377-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": null,
+   "post_id": 2377,
+   "post_url": "https://t.me/alem_cinema/2377",
+   "posted_at": "2026-12-10T17:21:02+00:00",
+   "processed_at": "2026-12-11T01:51:55+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 0.95,
+     "date": "2026-12-11",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-11",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-11",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "16:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-11",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "17:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-11",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-11",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "20:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-12",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-12",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-12",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "16:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-12",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "17:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-12",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "18:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-12",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-12",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "20:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-13",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-13",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-13",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "16:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-13",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "17:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-13",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-13",
+     "film_title": "ማየዬ",
+     "film_title_latin": "Mayeye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "20:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-11",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-12",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-13",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-11",
+     "film_title": "አቧራው ጨሰ",
+     "film_title_latin": "Abwaraw Chese",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "18:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-13",
+     "film_title": "ጉሸን",
+     "film_title_latin": "Gushen",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "18:20"
+    }
+   ],
+   "status": "ok"
   }
  }
 }
