@@ -1,24 +1,8 @@
 {
  "cinema_id": "garad",
- "last_checked": "2026-12-11T18:11:01+03:00",
+ "last_checked": "2026-12-12T12:37:56+03:00",
  "last_error": null,
  "posters": {
-  "465-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-12T23:04:29+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "The image is a promotional movie poster for Avengers: Doomsday, not a showtime schedule.",
-   "post_id": 465,
-   "post_url": "https://t.me/garadmulticinema/465",
-   "posted_at": "2026-11-12T09:00:29+00:00",
-   "processed_at": "2026-11-12T23:04:29+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "466-0": {
    "attempts": 1,
    "error": null,
@@ -3869,6 +3853,18 @@
    "post_url": "https://t.me/garadmulticinema/506",
    "posted_at": "2026-12-11T15:00:18+00:00",
    "processed_at": "2026-12-11T18:11:03+03:00",
+   "status": "error"
+  },
+  "507-0": {
+   "attempts": 0,
+   "error": "all models over quota or overloaded; last error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "first_attempt_at": "2026-12-12T12:40:58+03:00",
+   "image": "posters/garad/507-0.jpg",
+   "index": 0,
+   "post_id": 507,
+   "post_url": "https://t.me/garadmulticinema/507",
+   "posted_at": "2026-12-11T16:22:45+00:00",
+   "processed_at": "2026-12-12T12:40:58+03:00",
    "status": "error"
   }
  }

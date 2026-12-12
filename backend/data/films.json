@@ -38,6 +38,15 @@
    "status": "skipped_amharic"
   }
  },
+ "afcbournemouthvsarsenal": {
+  "first_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
+  "title": "AFC Bournemouth vs Arsenal",
+  "tmdb": {
+   "checked_at": "2026-12-12T12:37:56+03:00",
+   "status": "none"
+  }
+ },
  "alfenesho": {
   "first_seen": "2026-11-12T18:21:23+00:00",
   "last_seen": "2026-11-15T21:53:07+03:00",
@@ -172,7 +181,7 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
    "post_url": "https://t.me/garadmulticinema/497",
@@ -268,7 +277,7 @@
  },
  "breeder": {
   "first_seen": "2026-12-06T16:03:01+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/breeder.jpg",
    "post_url": "https://t.me/chewatacinema/102",
@@ -350,11 +359,11 @@
  },
  "clayface": {
   "first_seen": "2026-11-29T18:09:36+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/clayface.jpg",
-   "post_url": "https://t.me/GastCinema/4945",
-   "posted_at": "2026-12-09T19:43:12+00:00"
+   "post_url": "https://t.me/Century_Cinema/2376",
+   "posted_at": "2026-12-11T17:49:23+00:00"
   },
   "title": "CLAYFACE",
   "tmdb": {
@@ -442,11 +451,11 @@
  },
  "ebenezer": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/ebenezer.jpg",
-   "post_url": "https://t.me/Century_Cinema/2374",
-   "posted_at": "2026-12-09T18:29:57+00:00"
+   "post_url": "https://t.me/Century_Cinema/2376",
+   "posted_at": "2026-12-11T17:49:23+00:00"
   },
   "title": "EBENEZER",
   "tmdb": {
@@ -519,11 +528,11 @@
  },
  "fockerinlaw": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/fockerinlaw.jpg",
-   "post_url": "https://t.me/GastCinema/4945",
-   "posted_at": "2026-12-09T19:43:12+00:00"
+   "post_url": "https://t.me/Century_Cinema/2376",
+   "posted_at": "2026-12-11T17:49:23+00:00"
   },
   "title": "FOCKER IN-LAW",
   "tmdb": {
@@ -614,7 +623,7 @@
  },
  "gushen": {
   "first_seen": "2026-11-23T03:39:05+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/gushen.jpg",
    "post_url": "https://t.me/alem_cinema/2377",
@@ -634,19 +643,6 @@
    "posted_at": "2026-11-29T19:08:48+00:00"
   },
   "title": "Gushign",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
- "gushn": {
-  "first_seen": "2026-11-08T18:09:04+00:00",
-  "last_seen": "2026-11-11T22:38:11+03:00",
-  "thumbnail": {
-   "image": "films/gushn.jpg",
-   "post_url": "https://t.me/alem_cinema/2344",
-   "posted_at": "2026-11-08T18:09:04+00:00"
-  },
-  "title": "Gushn",
   "tmdb": {
    "status": "skipped_amharic"
   }
@@ -707,11 +703,11 @@
  },
  "hexed": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/hexed.jpg",
-   "post_url": "https://t.me/GastCinema/4945",
-   "posted_at": "2026-12-09T19:43:12+00:00"
+   "post_url": "https://t.me/Century_Cinema/2376",
+   "posted_at": "2026-12-11T17:49:23+00:00"
   },
   "title": "HEXED",
   "tmdb": {
@@ -865,11 +861,11 @@
  },
  "laboro": {
   "first_seen": "2026-11-27T16:16:13+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/laboro.jpg",
-   "post_url": "https://t.me/alem_cinema/2377",
-   "posted_at": "2026-12-10T17:21:02+00:00"
+   "post_url": "https://t.me/Century_Cinema/2376",
+   "posted_at": "2026-12-11T17:49:23+00:00"
   },
   "title": "Laboro",
   "tmdb": {
@@ -967,7 +963,7 @@
  },
  "mayeye": {
   "first_seen": "2026-12-10T17:21:02+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/mayeye.jpg",
    "post_url": "https://t.me/alem_cinema/2377",
@@ -1132,11 +1128,11 @@
  },
  "spidermanbrandnewday": {
   "first_seen": "2026-10-05T21:21:37+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/spidermanbrandnewday.jpg",
-   "post_url": "https://t.me/Century_Cinema/2374",
-   "posted_at": "2026-12-09T18:29:57+00:00"
+   "post_url": "https://t.me/Century_Cinema/2376",
+   "posted_at": "2026-12-11T17:49:23+00:00"
   },
   "title": "SPIDER-MAN: BRAND NEW DAY",
   "tmdb": {
@@ -1244,7 +1240,7 @@
  },
  "thebeast": {
   "first_seen": "2026-11-15T19:30:08+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/thebeast.jpg",
    "post_url": "https://t.me/chewatacinema/102",
@@ -1358,11 +1354,11 @@
  },
  "theodyssey": {
   "first_seen": "2026-10-04T14:56:09+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/theodyssey.jpg",
-   "post_url": "https://t.me/GastCinema/4945",
-   "posted_at": "2026-12-09T19:43:12+00:00"
+   "post_url": "https://t.me/Century_Cinema/2376",
+   "posted_at": "2026-12-11T17:49:23+00:00"
   },
   "title": "THE ODYSSEY",
   "tmdb": {
@@ -1452,7 +1448,7 @@
  },
  "wayofthewarriorkid": {
   "first_seen": "2026-12-06T16:03:01+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/wayofthewarriorkid.jpg",
    "post_url": "https://t.me/chewatacinema/102",
@@ -1518,7 +1514,7 @@
  },
  "whalefall": {
   "first_seen": "2026-10-05T15:00:04+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/whalefall.jpg",
    "post_url": "https://t.me/chewatacinema/102",
@@ -1545,7 +1541,7 @@
  },
  "wicker": {
   "first_seen": "2026-11-26T16:07:01+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/wicker.jpg",
    "post_url": "https://t.me/chewatacinema/102",
@@ -1574,11 +1570,11 @@
  },
  "wildwood": {
   "first_seen": "2026-12-09T19:43:12+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-12T12:37:56+03:00",
   "thumbnail": {
    "image": "films/wildwood.jpg",
-   "post_url": "https://t.me/GastCinema/4945",
-   "posted_at": "2026-12-09T19:43:12+00:00"
+   "post_url": "https://t.me/Century_Cinema/2376",
+   "posted_at": "2026-12-11T17:49:23+00:00"
   },
   "title": "WILDWOOD",
   "tmdb": {
