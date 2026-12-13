@@ -25,6 +25,19 @@
    "status": "skipped_amharic"
   }
  },
+ "abor": {
+  "first_seen": "2026-12-13T19:46:00+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/abor.jpg",
+   "post_url": "https://t.me/alem_cinema/2379",
+   "posted_at": "2026-12-13T19:46:00+00:00"
+  },
+  "title": "Abor",
+  "tmdb": {
+   "status": "skipped_amharic"
+  }
+ },
  "abwarawchese": {
   "first_seen": "2026-12-10T17:21:02+00:00",
   "last_seen": "2026-12-11T18:11:01+03:00",
@@ -82,6 +95,19 @@
    "posted_at": "2026-11-23T03:39:05+00:00"
   },
   "title": "Alfetashim",
+  "tmdb": {
+   "status": "skipped_amharic"
+  }
+ },
+ "algawerash": {
+  "first_seen": "2026-12-13T19:46:00+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/algawerash.jpg",
+   "post_url": "https://t.me/alem_cinema/2379",
+   "posted_at": "2026-12-13T19:46:00+00:00"
+  },
+  "title": "Alga Werash",
   "tmdb": {
    "status": "skipped_amharic"
   }
@@ -181,13 +207,13 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
-   "post_url": "https://t.me/garadmulticinema/497",
-   "posted_at": "2026-12-07T14:17:18+00:00"
+   "post_url": "https://t.me/GastCinema/4958",
+   "posted_at": "2026-12-13T12:41:05+00:00"
   },
-  "title": "AVENGERS: DOOMSDAY",
+  "title": "Avengers: Doomsday",
   "tmdb": {
    "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "certification": "PG-13",
@@ -210,13 +236,17 @@
  },
  "avengersendgame": {
   "first_seen": "2026-12-11T16:22:45+00:00",
-  "last_seen": "2026-12-11T16:22:45+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/avengersendgame.jpg",
-   "post_url": "https://t.me/garadmulticinema/507",
-   "posted_at": "2026-12-11T16:22:45+00:00"
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
   },
-  "title": "Avengers: Endgame"
+  "title": "Avengers: Endgame",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
+  }
  },
  "avengersendgameencore": {
   "first_seen": "2026-11-15T19:30:08+00:00",
@@ -234,15 +264,15 @@
  },
  "avengersinfinitywar": {
   "first_seen": "2026-12-04T15:00:04+00:00",
-  "last_seen": "2026-12-05T23:32:19+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/avengersinfinitywar.jpg",
-   "post_url": "https://t.me/garadmulticinema/490",
-   "posted_at": "2026-12-04T15:00:04+00:00"
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
   },
   "title": "Avengers: Infinity War",
   "tmdb": {
-   "checked_at": "2026-12-04T23:53:22+03:00",
+   "checked_at": "2026-12-14T00:42:23+03:00",
    "status": "none"
   }
  },
@@ -283,6 +313,34 @@
   "title": "Baloch ina Mistoch",
   "tmdb": {
    "status": "skipped_amharic"
+  }
+ },
+ "blackpanther2018": {
+  "first_seen": "2026-12-13T20:41:43+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/blackpanther2018.jpg",
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
+  },
+  "title": "Black Panther (2018)",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
+  }
+ },
+ "blackpantherwakandaforever": {
+  "first_seen": "2026-12-13T20:41:43+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/blackpantherwakandaforever.jpg",
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
+  },
+  "title": "Black Panther: Wakanda Forever",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
   }
  },
  "breeder": {
@@ -369,11 +427,11 @@
  },
  "clayface": {
   "first_seen": "2026-11-29T18:09:36+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/clayface.jpg",
-   "post_url": "https://t.me/GastCinema/4951",
-   "posted_at": "2026-12-11T20:29:23+00:00"
+   "post_url": "https://t.me/Century_Cinema/2379",
+   "posted_at": "2026-12-13T18:15:44+00:00"
   },
   "title": "CLAYFACE",
   "tmdb": {
@@ -420,6 +478,48 @@
   },
   "title": "Coming Soon Movie 2"
  },
+ "deadpool2": {
+  "first_seen": "2026-12-13T20:41:43+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/deadpool2.jpg",
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
+  },
+  "title": "Deadpool 2",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
+  }
+ },
+ "deadpool2016": {
+  "first_seen": "2026-12-13T20:41:43+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/deadpool2016.jpg",
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
+  },
+  "title": "Deadpool (2016)",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
+  }
+ },
+ "deadpoolwolverine": {
+  "first_seen": "2026-12-13T20:41:43+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/deadpoolwolverine.jpg",
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
+  },
+  "title": "Deadpool & Wolverine",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
+  }
+ },
  "desey": {
   "first_seen": "2026-11-15T17:10:29+00:00",
   "last_seen": "2026-11-19T10:29:11+03:00",
@@ -431,6 +531,20 @@
   "title": "Desey",
   "tmdb": {
    "status": "skipped_amharic"
+  }
+ },
+ "doctorstrangeinthemultiverseofmadness": {
+  "first_seen": "2026-12-13T20:41:43+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/doctorstrangeinthemultiverseofmadness.jpg",
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
+  },
+  "title": "Doctor Strange in the Multiverse of Madness",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
   }
  },
  "dolma": {
@@ -525,11 +639,11 @@
  },
  "fockerinlaw": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/fockerinlaw.jpg",
-   "post_url": "https://t.me/Century_Cinema/2376",
-   "posted_at": "2026-12-11T17:49:23+00:00"
+   "post_url": "https://t.me/Century_Cinema/2379",
+   "posted_at": "2026-12-13T18:15:44+00:00"
   },
   "title": "FOCKER IN-LAW",
   "tmdb": {
@@ -644,6 +758,19 @@
    "status": "skipped_amharic"
   }
  },
+ "gushnya": {
+  "first_seen": "2026-12-13T19:46:00+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/gushnya.jpg",
+   "post_url": "https://t.me/alem_cinema/2379",
+   "posted_at": "2026-12-13T19:46:00+00:00"
+  },
+  "title": "Gushnya",
+  "tmdb": {
+   "status": "skipped_amharic"
+  }
+ },
  "guzen": {
   "first_seen": "2026-12-01T13:04:28+00:00",
   "last_seen": "2026-12-02T05:37:54+03:00",
@@ -731,7 +858,7 @@
  },
  "howtorobabank": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/howtorobabank.jpg",
    "post_url": "https://t.me/garadmulticinema/510",
@@ -832,15 +959,16 @@
  },
  "laboro": {
   "first_seen": "2026-11-27T16:16:13+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/laboro.jpg",
-   "post_url": "https://t.me/Century_Cinema/2376",
-   "posted_at": "2026-12-11T17:49:23+00:00"
+   "post_url": "https://t.me/Century_Cinema/2379",
+   "posted_at": "2026-12-13T18:15:44+00:00"
   },
-  "title": "Laboro",
+  "title": "LABORO",
   "tmdb": {
-   "status": "skipped_amharic"
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
   }
  },
  "loveofyourlife": {
@@ -932,9 +1060,22 @@
    "status": "none"
   }
  },
+ "mayapeya": {
+  "first_seen": "2026-12-13T19:46:00+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/mayapeya.jpg",
+   "post_url": "https://t.me/alem_cinema/2379",
+   "posted_at": "2026-12-13T19:46:00+00:00"
+  },
+  "title": "Mayapeya",
+  "tmdb": {
+   "status": "skipped_amharic"
+  }
+ },
  "mayaye": {
   "first_seen": "2026-12-12T15:00:53+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/mayaye.jpg",
    "post_url": "https://t.me/garadmulticinema/510",
@@ -1025,20 +1166,6 @@
    "status": "none"
   }
  },
- "ramayanapart1": {
-  "first_seen": "2026-11-04T15:00:39+00:00",
-  "last_seen": "2026-11-13T22:45:00+03:00",
-  "thumbnail": {
-   "image": "films/ramayanapart1.jpg",
-   "post_url": "https://t.me/garadmulticinema/464",
-   "posted_at": "2026-11-11T15:00:03+00:00"
-  },
-  "title": "Ramayana : Part 1",
-  "tmdb": {
-   "checked_at": "2026-11-13T09:49:25+03:00",
-   "status": "none"
-  }
- },
  "ramayanariseofalegend": {
   "first_seen": "2026-11-04T16:41:32+00:00",
   "last_seen": "2026-11-18T23:34:43+03:00",
@@ -1113,11 +1240,11 @@
  },
  "spidermanbrandnewday": {
   "first_seen": "2026-10-05T21:21:37+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/spidermanbrandnewday.jpg",
-   "post_url": "https://t.me/garadmulticinema/510",
-   "posted_at": "2026-12-12T15:00:53+00:00"
+   "post_url": "https://t.me/Century_Cinema/2379",
+   "posted_at": "2026-12-13T18:15:44+00:00"
   },
   "title": "SPIDER-MAN: BRAND NEW DAY",
   "tmdb": {
@@ -1251,6 +1378,20 @@
    "trailer_youtube_key": "5ckqV_uf8E0"
   }
  },
+ "thefantasticfourfirststeps": {
+  "first_seen": "2026-12-13T20:41:43+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/thefantasticfourfirststeps.jpg",
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
+  },
+  "title": "The Fantastic Four: First Steps",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
+  }
+ },
  "thelastsunrise": {
   "first_seen": "2026-10-05T21:21:37+00:00",
   "last_seen": "2026-11-28T10:52:44+03:00",
@@ -1339,11 +1480,11 @@
  },
  "theodyssey": {
   "first_seen": "2026-10-04T14:56:09+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/theodyssey.jpg",
-   "post_url": "https://t.me/garadmulticinema/510",
-   "posted_at": "2026-12-12T15:00:53+00:00"
+   "post_url": "https://t.me/Century_Cinema/2379",
+   "posted_at": "2026-12-13T18:15:44+00:00"
   },
   "title": "THE ODYSSEY",
   "tmdb": {
@@ -1364,6 +1505,20 @@
    "status": "matched",
    "title": "The Odyssey",
    "trailer_youtube_key": "Mzw2ttJD2qQ"
+  }
+ },
+ "thunderbolts": {
+  "first_seen": "2026-12-13T20:41:43+00:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
+  "thumbnail": {
+   "image": "films/thunderbolts.jpg",
+   "post_url": "https://t.me/chewatacinema/106",
+   "posted_at": "2026-12-13T20:41:43+00:00"
+  },
+  "title": "Thunderbolts*",
+  "tmdb": {
+   "checked_at": "2026-12-14T00:42:23+03:00",
+   "status": "none"
   }
  },
  "tottenhamvsarsenal": {
@@ -1542,11 +1697,11 @@
  },
  "wildwood": {
   "first_seen": "2026-12-09T19:43:12+00:00",
-  "last_seen": "2026-12-13T07:30:30+03:00",
+  "last_seen": "2026-12-14T00:42:23+03:00",
   "thumbnail": {
    "image": "films/wildwood.jpg",
-   "post_url": "https://t.me/GastCinema/4951",
-   "posted_at": "2026-12-11T20:29:23+00:00"
+   "post_url": "https://t.me/Century_Cinema/2379",
+   "posted_at": "2026-12-13T18:15:44+00:00"
   },
   "title": "WILDWOOD",
   "tmdb": {
