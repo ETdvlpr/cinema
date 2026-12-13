@@ -1,6 +1,6 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-12-12T12:37:56+03:00",
+ "last_checked": "2026-12-13T07:30:30+03:00",
  "last_error": null,
  "posters": {
   "4897-0": {
@@ -6687,28 +6687,240 @@
    "status": "not_schedule"
   },
   "4950-0": {
-   "attempts": 0,
-   "error": "all models over quota or overloaded; last error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "attempts": 1,
+   "error": null,
    "first_attempt_at": "2026-12-12T12:40:46+03:00",
-   "image": "posters/gast/4950-0.jpg",
+   "image": null,
    "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": "The image is a movie poster for 'ማያዬ' without any screening schedule or showtimes printed.",
    "post_id": 4950,
    "post_url": "https://t.me/GastCinema/4950",
    "posted_at": "2026-12-11T16:39:42+00:00",
-   "processed_at": "2026-12-12T12:40:46+03:00",
-   "status": "error"
+   "processed_at": "2026-12-13T07:34:22+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   },
   "4951-0": {
-   "attempts": 0,
-   "error": "all models over quota or overloaded; last error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "attempts": 1,
+   "error": null,
    "first_attempt_at": "2026-12-12T12:38:20+03:00",
    "image": "posters/gast/4951-0.jpg",
    "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": null,
    "post_id": 4951,
    "post_url": "https://t.me/GastCinema/4951",
    "posted_at": "2026-12-11T20:29:23+00:00",
-   "processed_at": "2026-12-12T12:38:20+03:00",
-   "status": "error"
+   "processed_at": "2026-12-13T07:33:00+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "MAYAYE",
+     "film_title_latin": "MAYAYE",
+     "format": "2D",
+     "hall": "CINEMA 2",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "MAYAYE",
+     "film_title_latin": "MAYAYE",
+     "format": "2D",
+     "hall": "CINEMA 2",
+     "language": null,
+     "price_birr": null,
+     "time": "15:15"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "MAYAYE",
+     "film_title_latin": "MAYAYE",
+     "format": "2D",
+     "hall": "CINEMA 2",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "SPIDER MAN:(BRAND NEW DAY) BRAND NEW DAY",
+     "film_title_latin": "SPIDER MAN:(BRAND NEW DAY) BRAND NEW DAY",
+     "format": "2D",
+     "hall": "GOLD 2",
+     "language": null,
+     "price_birr": null,
+     "time": "12:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "THE ODYSSEY",
+     "film_title_latin": "THE ODYSSEY",
+     "format": "2D",
+     "hall": "GOLD 3",
+     "language": null,
+     "price_birr": null,
+     "time": "12:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "THE ODYSSEY",
+     "film_title_latin": "THE ODYSSEY",
+     "format": "2D",
+     "hall": "GOLD 3",
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "THE ODYSSEY",
+     "film_title_latin": "THE ODYSSEY",
+     "format": "2D",
+     "hall": "GOLD 3",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "THE ODYSSEY",
+     "film_title_latin": "THE ODYSSEY",
+     "format": "2D",
+     "hall": "GOLD 3",
+     "language": null,
+     "price_birr": null,
+     "time": "21:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "HEXED",
+     "film_title_latin": "HEXED",
+     "format": "2D",
+     "hall": "GOLD 1",
+     "language": null,
+     "price_birr": null,
+     "time": "12:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "HEXED",
+     "film_title_latin": "HEXED",
+     "format": "2D",
+     "hall": "GOLD 1",
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "HEXED",
+     "film_title_latin": "HEXED",
+     "format": "2D",
+     "hall": "GOLD 1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:15"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "HEXED",
+     "film_title_latin": "HEXED",
+     "format": "2D",
+     "hall": "GOLD 2",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "CLAYFACE",
+     "film_title_latin": "CLAYFACE",
+     "format": "2D",
+     "hall": "GOLD 2",
+     "language": null,
+     "price_birr": null,
+     "time": "19:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "CLAYFACE",
+     "film_title_latin": "CLAYFACE",
+     "format": "2D",
+     "hall": "GOLD 1",
+     "language": null,
+     "price_birr": null,
+     "time": "21:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "HOW TO ROB A BANK",
+     "film_title_latin": "HOW TO ROB A BANK",
+     "format": "2D",
+     "hall": "GOLD 2",
+     "language": null,
+     "price_birr": null,
+     "time": "21:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "WILDWOOD",
+     "film_title_latin": "WILDWOOD",
+     "format": "2D",
+     "hall": "GOLD 2",
+     "language": null,
+     "price_birr": null,
+     "time": "14:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-12",
+     "film_title": "WILDWOOD",
+     "film_title_latin": "WILDWOOD",
+     "format": "2D",
+     "hall": "GOLD 1",
+     "language": null,
+     "price_birr": null,
+     "time": "16:00"
+    }
+   ],
+   "status": "ok"
+  },
+  "4953-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-13T07:32:01+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "Promotional poster for Avengers Doomsday counting down 5 days left, not a screening schedule.",
+   "post_id": 4953,
+   "post_url": "https://t.me/GastCinema/4953",
+   "posted_at": "2026-12-12T10:54:56+00:00",
+   "processed_at": "2026-12-13T07:32:01+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   }
  }
 }

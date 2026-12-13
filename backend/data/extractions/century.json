@@ -1,6 +1,6 @@
 {
  "cinema_id": "century",
- "last_checked": "2026-12-12T12:37:56+03:00",
+ "last_checked": "2026-12-13T07:30:30+03:00",
  "last_error": null,
  "posters": {
   "2356-0": {
@@ -2794,6 +2794,22 @@
     }
    ],
    "status": "ok"
+  },
+  "2377-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-13T07:32:25+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": "Promotional countdown poster for Avengers: Doomsday without screening times.",
+   "post_id": 2377,
+   "post_url": "https://t.me/Century_Cinema/2377",
+   "posted_at": "2026-12-12T10:41:28+00:00",
+   "processed_at": "2026-12-13T07:32:25+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   }
  }
 }

@@ -40,7 +40,7 @@
  },
  "afcbournemouthvsarsenal": {
   "first_seen": "2026-12-12T12:37:56+03:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "title": "AFC Bournemouth vs Arsenal",
   "tmdb": {
    "checked_at": "2026-12-12T12:37:56+03:00",
@@ -181,7 +181,7 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
    "post_url": "https://t.me/garadmulticinema/497",
@@ -207,6 +207,16 @@
    "title": "Avengers: Doomsday",
    "trailer_youtube_key": "irVNGjRFZGk"
   }
+ },
+ "avengersendgame": {
+  "first_seen": "2026-12-11T16:22:45+00:00",
+  "last_seen": "2026-12-11T16:22:45+00:00",
+  "thumbnail": {
+   "image": "films/avengersendgame.jpg",
+   "post_url": "https://t.me/garadmulticinema/507",
+   "posted_at": "2026-12-11T16:22:45+00:00"
+  },
+  "title": "Avengers: Endgame"
  },
  "avengersendgameencore": {
   "first_seen": "2026-11-15T19:30:08+00:00",
@@ -359,11 +369,11 @@
  },
  "clayface": {
   "first_seen": "2026-11-29T18:09:36+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/clayface.jpg",
-   "post_url": "https://t.me/Century_Cinema/2376",
-   "posted_at": "2026-12-11T17:49:23+00:00"
+   "post_url": "https://t.me/GastCinema/4951",
+   "posted_at": "2026-12-11T20:29:23+00:00"
   },
   "title": "CLAYFACE",
   "tmdb": {
@@ -436,22 +446,9 @@
    "status": "skipped_amharic"
   }
  },
- "dolovia": {
-  "first_seen": "2026-10-18T17:47:52+00:00",
-  "last_seen": "2026-11-12T22:56:45+03:00",
-  "thumbnail": {
-   "image": "films/dolovia.jpg",
-   "post_url": "https://t.me/alem_cinema/2344",
-   "posted_at": "2026-11-08T18:09:04+00:00"
-  },
-  "title": "Dolovia",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "ebenezer": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/ebenezer.jpg",
    "post_url": "https://t.me/Century_Cinema/2376",
@@ -528,7 +525,7 @@
  },
  "fockerinlaw": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/fockerinlaw.jpg",
    "post_url": "https://t.me/Century_Cinema/2376",
@@ -623,7 +620,7 @@
  },
  "gushen": {
   "first_seen": "2026-11-23T03:39:05+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/gushen.jpg",
    "post_url": "https://t.me/alem_cinema/2377",
@@ -703,11 +700,11 @@
  },
  "hexed": {
   "first_seen": "2026-11-25T17:14:34+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/hexed.jpg",
-   "post_url": "https://t.me/Century_Cinema/2376",
-   "posted_at": "2026-12-11T17:49:23+00:00"
+   "post_url": "https://t.me/GastCinema/4951",
+   "posted_at": "2026-12-11T20:29:23+00:00"
   },
   "title": "HEXED",
   "tmdb": {
@@ -734,13 +731,13 @@
  },
  "howtorobabank": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-12-11T18:11:01+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/howtorobabank.jpg",
-   "post_url": "https://t.me/GastCinema/4945",
-   "posted_at": "2026-12-09T19:43:12+00:00"
+   "post_url": "https://t.me/garadmulticinema/510",
+   "posted_at": "2026-12-12T15:00:53+00:00"
   },
-  "title": "HOW TO ROB A BANK",
+  "title": "How to Rob a Bank",
   "tmdb": {
    "backdrop_path": "/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
    "certification": "R",
@@ -759,19 +756,6 @@
    "status": "matched",
    "title": "How to Rob a Bank",
    "trailer_youtube_key": "ORxw68y3lyw"
-  }
- },
- "huletfit": {
-  "first_seen": "2026-10-15T18:09:49+00:00",
-  "last_seen": "2026-11-12T22:56:45+03:00",
-  "thumbnail": {
-   "image": "films/huletfit.jpg",
-   "post_url": "https://t.me/alem_cinema/2344",
-   "posted_at": "2026-11-08T18:09:04+00:00"
-  },
-  "title": "Hulet Fit",
-  "tmdb": {
-   "status": "skipped_amharic"
   }
  },
  "iceageboilingpoint": {
@@ -806,19 +790,6 @@
    "posted_at": "2026-12-06T14:00:26+00:00"
   },
   "title": "Jumanji"
- },
- "kenzare": {
-  "first_seen": "2026-11-08T18:09:04+00:00",
-  "last_seen": "2026-11-12T22:56:45+03:00",
-  "thumbnail": {
-   "image": "films/kenzare.jpg",
-   "post_url": "https://t.me/alem_cinema/2344",
-   "posted_at": "2026-11-08T18:09:04+00:00"
-  },
-  "title": "Ken Zare",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
  },
  "kiknenteyeqechignlinager": {
   "first_seen": "2026-11-26T16:40:52+00:00",
@@ -861,7 +832,7 @@
  },
  "laboro": {
   "first_seen": "2026-11-27T16:16:13+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/laboro.jpg",
    "post_url": "https://t.me/Century_Cinema/2376",
@@ -961,9 +932,23 @@
    "status": "none"
   }
  },
+ "mayaye": {
+  "first_seen": "2026-12-12T15:00:53+00:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
+  "thumbnail": {
+   "image": "films/mayaye.jpg",
+   "post_url": "https://t.me/garadmulticinema/510",
+   "posted_at": "2026-12-12T15:00:53+00:00"
+  },
+  "title": "MAYAYE",
+  "tmdb": {
+   "checked_at": "2026-12-13T07:30:30+03:00",
+   "status": "none"
+  }
+ },
  "mayeye": {
   "first_seen": "2026-12-10T17:21:02+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/mayeye.jpg",
    "post_url": "https://t.me/alem_cinema/2377",
@@ -1128,11 +1113,11 @@
  },
  "spidermanbrandnewday": {
   "first_seen": "2026-10-05T21:21:37+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/spidermanbrandnewday.jpg",
-   "post_url": "https://t.me/Century_Cinema/2376",
-   "posted_at": "2026-12-11T17:49:23+00:00"
+   "post_url": "https://t.me/garadmulticinema/510",
+   "posted_at": "2026-12-12T15:00:53+00:00"
   },
   "title": "SPIDER-MAN: BRAND NEW DAY",
   "tmdb": {
@@ -1160,8 +1145,8 @@
   "last_seen": "2026-12-11T18:11:01+03:00",
   "thumbnail": {
    "image": "films/spidermanbrandnewdaybrandnewday.jpg",
-   "post_url": "https://t.me/GastCinema/4945",
-   "posted_at": "2026-12-09T19:43:12+00:00"
+   "post_url": "https://t.me/GastCinema/4951",
+   "posted_at": "2026-12-11T20:29:23+00:00"
   },
   "title": "SPIDER MAN:(BRAND NEW DAY) BRAND NEW DAY",
   "tmdb": {
@@ -1354,11 +1339,11 @@
  },
  "theodyssey": {
   "first_seen": "2026-10-04T14:56:09+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/theodyssey.jpg",
-   "post_url": "https://t.me/Century_Cinema/2376",
-   "posted_at": "2026-12-11T17:49:23+00:00"
+   "post_url": "https://t.me/garadmulticinema/510",
+   "posted_at": "2026-12-12T15:00:53+00:00"
   },
   "title": "THE ODYSSEY",
   "tmdb": {
@@ -1486,19 +1471,6 @@
    "status": "skipped_amharic"
   }
  },
- "wenjelualteweledem": {
-  "first_seen": "2026-11-08T18:09:04+00:00",
-  "last_seen": "2026-11-12T22:56:45+03:00",
-  "thumbnail": {
-   "image": "films/wenjelualteweledem.jpg",
-   "post_url": "https://t.me/alem_cinema/2344",
-   "posted_at": "2026-11-08T18:09:04+00:00"
-  },
-  "title": "Wenjelu Alteweledem",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "wenjepeasatalakiyu": {
   "first_seen": "2026-11-15T17:10:29+00:00",
   "last_seen": "2026-11-18T23:34:43+03:00",
@@ -1570,11 +1542,11 @@
  },
  "wildwood": {
   "first_seen": "2026-12-09T19:43:12+00:00",
-  "last_seen": "2026-12-12T12:37:56+03:00",
+  "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/wildwood.jpg",
-   "post_url": "https://t.me/Century_Cinema/2376",
-   "posted_at": "2026-12-11T17:49:23+00:00"
+   "post_url": "https://t.me/GastCinema/4951",
+   "posted_at": "2026-12-11T20:29:23+00:00"
   },
   "title": "WILDWOOD",
   "tmdb": {
