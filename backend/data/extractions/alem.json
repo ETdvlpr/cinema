@@ -1,6 +1,6 @@
 {
  "cinema_id": "alem",
- "last_checked": "2026-12-14T00:42:23+03:00",
+ "last_checked": "2026-12-14T17:12:30+03:00",
  "last_error": null,
  "posters": {
   "2347-0": {
@@ -3567,6 +3567,22 @@
     }
    ],
    "status": "ok"
+  },
+  "2381-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-14T17:32:11+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "This image is a promotional poster for a theater play titled 'ጉሽን' (Gushn) and does not contain a showtime schedule.",
+   "post_id": 2381,
+   "post_url": "https://t.me/alem_cinema/2381",
+   "posted_at": "2026-12-14T07:45:09+00:00",
+   "processed_at": "2026-12-14T17:32:11+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   }
  }
 }

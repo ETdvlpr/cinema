@@ -1,24 +1,8 @@
 {
  "cinema_id": "garad",
- "last_checked": "2026-12-14T00:42:23+03:00",
+ "last_checked": "2026-12-14T17:12:30+03:00",
  "last_error": null,
  "posters": {
-  "467-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-14T21:23:47+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "The image is a single-film promotional poster for Avengers: Doomsday, not a showtime schedule.",
-   "post_id": 467,
-   "post_url": "https://t.me/garadmulticinema/467",
-   "posted_at": "2026-11-14T09:01:28+00:00",
-   "processed_at": "2026-11-14T21:23:47+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "468-0": {
    "attempts": 1,
    "error": null,
@@ -4268,6 +4252,22 @@
    "post_url": "https://t.me/garadmulticinema/511",
    "posted_at": "2026-12-13T09:05:03+00:00",
    "processed_at": "2026-12-14T00:47:05+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
+  },
+  "512-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-14T17:29:25+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "The image is a promotional movie poster for Avengers: Doomsday, not a cinema showtime schedule.",
+   "post_id": 512,
+   "post_url": "https://t.me/garadmulticinema/512",
+   "posted_at": "2026-12-14T09:20:03+00:00",
+   "processed_at": "2026-12-14T17:29:25+03:00",
    "rejected": [],
    "showtimes": [],
    "status": "not_schedule"
