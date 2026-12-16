@@ -1,6 +1,6 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-12-16T11:36:47+03:00",
+ "last_checked": "2026-12-17T00:06:22+03:00",
  "last_error": null,
  "posters": {
   "4903-0": {
@@ -7933,6 +7933,50 @@
    "rejected": [],
    "showtimes": [],
    "status": "not_schedule"
+  },
+  "4971-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-17T00:11:29+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": "Promotional poster for Avengers: Doomsday without screening times.",
+   "post_id": 4971,
+   "post_url": "https://t.me/GastCinema/4971",
+   "posted_at": "2026-12-16T14:00:33+00:00",
+   "processed_at": "2026-12-17T00:11:29+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
+  },
+  "4973-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-17T00:09:18+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": "This image is a parking announcement, not a movie schedule.",
+   "post_id": 4973,
+   "post_url": "https://t.me/GastCinema/4973",
+   "posted_at": "2026-12-16T14:46:20+00:00",
+   "processed_at": "2026-12-17T00:09:18+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
+  },
+  "4975-0": {
+   "attempts": 0,
+   "error": "all models over quota or overloaded; last error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "first_attempt_at": "2026-12-17T00:07:21+03:00",
+   "image": "posters/gast/4975-0.jpg",
+   "index": 0,
+   "post_id": 4975,
+   "post_url": "https://t.me/GastCinema/4975",
+   "posted_at": "2026-12-16T15:39:17+00:00",
+   "processed_at": "2026-12-17T00:07:21+03:00",
+   "status": "error"
   }
  }
 }

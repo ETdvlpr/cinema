@@ -1,6 +1,6 @@
 {
  "cinema_id": "century",
- "last_checked": "2026-12-16T11:36:47+03:00",
+ "last_checked": "2026-12-17T00:06:22+03:00",
  "last_error": null,
  "posters": {
   "2358-0": {
@@ -2690,6 +2690,237 @@
      "language": null,
      "price_birr": null,
      "time": "13:00"
+    }
+   ],
+   "status": "ok"
+  },
+  "2383-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-17T00:07:33+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": null,
+   "post_id": 2383,
+   "post_url": "https://t.me/Century_Cinema/2383",
+   "posted_at": "2026-12-16T14:48:41+00:00",
+   "processed_at": "2026-12-17T00:07:33+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
+  },
+  "2384-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-17T00:06:25+03:00",
+   "image": "posters/century/2384-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": "Both Gregorian (DEC 17 - 19) and Ethiopian (ታህሳስ 8 - 10) date ranges are printed.",
+   "post_id": 2384,
+   "post_url": "https://t.me/Century_Cinema/2384",
+   "posted_at": "2026-12-16T16:32:03+00:00",
+   "processed_at": "2026-12-17T00:06:25+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 0.95,
+     "date": "2026-12-17",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "23:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-18",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "23:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-19",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "23:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-17",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-18",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-19",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-17",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-18",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-19",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-17",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-18",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-19",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-17",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-18",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-19",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-17",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "20:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-18",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "20:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-19",
+     "film_title": "AVENGERS: DOOMSDAY",
+     "film_title_latin": "AVENGERS: DOOMSDAY",
+     "format": "2D",
+     "hall": "C3",
+     "language": null,
+     "price_birr": null,
+     "time": "20:00"
     }
    ],
    "status": "ok"
