@@ -1,6 +1,6 @@
 {
  "cinema_id": "chewata",
- "last_checked": "2026-12-17T00:06:22+03:00",
+ "last_checked": "2026-12-17T08:55:33+03:00",
  "last_error": null,
  "posters": {
   "100-0": {
@@ -722,6 +722,188 @@
      "language": null,
      "price_birr": null,
      "time": "18:00"
+    }
+   ],
+   "status": "ok"
+  },
+  "107-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-17T08:55:35+03:00",
+   "image": "posters/chewata/107-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": "Includes a live football match screening on Sunday Dec 20.",
+   "post_id": 107,
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00",
+   "processed_at": "2026-12-17T08:55:35+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 1.0,
+     "date": "2026-12-18",
+     "film_title": "Avengers: Infinity War",
+     "film_title_latin": "Avengers: Infinity War",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-20",
+     "film_title": "Avengers: Infinity War",
+     "film_title_latin": "Avengers: Infinity War",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-18",
+     "film_title": "Doctor Strange in the Multiverse of Madness",
+     "film_title_latin": "Doctor Strange in the Multiverse of Madness",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-19",
+     "film_title": "Doctor Strange in the Multiverse of Madness",
+     "film_title_latin": "Doctor Strange in the Multiverse of Madness",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-18",
+     "film_title": "Thunderbolts*",
+     "film_title_latin": "Thunderbolts*",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-20",
+     "film_title": "Thunderbolts*",
+     "film_title_latin": "Thunderbolts*",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-18",
+     "film_title": "Avengers: Endgame",
+     "film_title_latin": "Avengers: Endgame",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "13:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-19",
+     "film_title": "Avengers: Endgame",
+     "film_title_latin": "Avengers: Endgame",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-20",
+     "film_title": "Avengers: Endgame",
+     "film_title_latin": "Avengers: Endgame",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "13:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-18",
+     "film_title": "Black Panther: Wakanda Forever",
+     "film_title_latin": "Black Panther: Wakanda Forever",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-19",
+     "film_title": "Black Panther: Wakanda Forever",
+     "film_title_latin": "Black Panther: Wakanda Forever",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "13:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-19",
+     "film_title": "Black Panther (2018)",
+     "film_title_latin": "Black Panther (2018)",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-19",
+     "film_title": "The Fantastic Four: First Steps",
+     "film_title_latin": "The Fantastic Four: First Steps",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2026-12-20",
+     "film_title": "The Fantastic Four: First Steps",
+     "film_title_latin": "The Fantastic Four: First Steps",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-20",
+     "film_title": "Man United vs Arsenal",
+     "film_title_latin": "Man United vs Arsenal",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:30"
     }
    ],
    "status": "ok"

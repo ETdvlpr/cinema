@@ -14,7 +14,7 @@
  },
  "abor": {
   "first_seen": "2026-12-13T19:46:00+00:00",
-  "last_seen": "2026-12-17T00:06:22+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/abor.jpg",
    "post_url": "https://t.me/alem_cinema/2379",
@@ -154,13 +154,13 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-17T00:06:22+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
    "post_url": "https://t.me/Century_Cinema/2384",
    "posted_at": "2026-12-16T16:32:03+00:00"
   },
-  "title": "AVENGERS: DOOMSDAY",
+  "title": "AVENGERS:DOOMSDAY",
   "tmdb": {
    "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "certification": "PG-13",
@@ -183,11 +183,11 @@
  },
  "avengersendgame": {
   "first_seen": "2026-12-11T16:22:45+00:00",
-  "last_seen": "2026-12-16T11:36:47+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/avengersendgame.jpg",
-   "post_url": "https://t.me/chewatacinema/106",
-   "posted_at": "2026-12-13T20:41:43+00:00"
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00"
   },
   "title": "Avengers: Endgame",
   "tmdb": {
@@ -211,11 +211,11 @@
  },
  "avengersinfinitywar": {
   "first_seen": "2026-12-04T15:00:04+00:00",
-  "last_seen": "2026-12-17T00:06:22+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/avengersinfinitywar.jpg",
-   "post_url": "https://t.me/chewatacinema/106",
-   "posted_at": "2026-12-13T20:41:43+00:00"
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00"
   },
   "title": "Avengers: Infinity War",
   "tmdb": {
@@ -264,11 +264,11 @@
  },
  "blackpanther2018": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-14T17:12:30+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/blackpanther2018.jpg",
-   "post_url": "https://t.me/chewatacinema/106",
-   "posted_at": "2026-12-13T20:41:43+00:00"
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00"
   },
   "title": "Black Panther (2018)",
   "tmdb": {
@@ -278,11 +278,11 @@
  },
  "blackpantherwakandaforever": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-14T17:12:30+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/blackpantherwakandaforever.jpg",
-   "post_url": "https://t.me/chewatacinema/106",
-   "posted_at": "2026-12-13T20:41:43+00:00"
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00"
   },
   "title": "Black Panther: Wakanda Forever",
   "tmdb": {
@@ -383,7 +383,7 @@
  },
  "deadpool2": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-17T00:06:22+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/deadpool2.jpg",
    "post_url": "https://t.me/chewatacinema/106",
@@ -411,7 +411,7 @@
  },
  "deadpoolwolverine": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-17T00:06:22+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/deadpoolwolverine.jpg",
    "post_url": "https://t.me/chewatacinema/106",
@@ -438,11 +438,11 @@
  },
  "doctorstrangeinthemultiverseofmadness": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-14T17:12:30+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/doctorstrangeinthemultiverseofmadness.jpg",
-   "post_url": "https://t.me/chewatacinema/106",
-   "posted_at": "2026-12-13T20:41:43+00:00"
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00"
   },
   "title": "Doctor Strange in the Multiverse of Madness",
   "tmdb": {
@@ -927,9 +927,23 @@
    "status": "none"
   }
  },
+ "manunitedvsarsenal": {
+  "first_seen": "2026-12-16T22:32:01+00:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
+  "thumbnail": {
+   "image": "films/manunitedvsarsenal.jpg",
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00"
+  },
+  "title": "Man United vs Arsenal",
+  "tmdb": {
+   "checked_at": "2026-12-17T08:55:33+03:00",
+   "status": "none"
+  }
+ },
  "mayapeya": {
   "first_seen": "2026-12-13T19:46:00+00:00",
-  "last_seen": "2026-12-17T00:06:22+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/mayapeya.jpg",
    "post_url": "https://t.me/alem_cinema/2379",
@@ -1247,11 +1261,11 @@
  },
  "thefantasticfourfirststeps": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-16T11:36:47+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/thefantasticfourfirststeps.jpg",
-   "post_url": "https://t.me/chewatacinema/106",
-   "posted_at": "2026-12-13T20:41:43+00:00"
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00"
   },
   "title": "The Fantastic Four: First Steps",
   "tmdb": {
@@ -1376,11 +1390,11 @@
  },
  "thunderbolts": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-17T00:06:22+03:00",
+  "last_seen": "2026-12-17T08:55:33+03:00",
   "thumbnail": {
    "image": "films/thunderbolts.jpg",
-   "post_url": "https://t.me/chewatacinema/106",
-   "posted_at": "2026-12-13T20:41:43+00:00"
+   "post_url": "https://t.me/chewatacinema/107",
+   "posted_at": "2026-12-16T22:32:01+00:00"
   },
   "title": "Thunderbolts*",
   "tmdb": {
