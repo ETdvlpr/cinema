@@ -154,11 +154,11 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
-   "post_url": "https://t.me/Century_Cinema/2384",
-   "posted_at": "2026-12-16T16:32:03+00:00"
+   "post_url": "https://t.me/Century_Cinema/2385",
+   "posted_at": "2026-12-17T14:45:26+00:00"
   },
   "title": "AVENGERS:DOOMSDAY",
   "tmdb": {
@@ -183,7 +183,7 @@
  },
  "avengersendgame": {
   "first_seen": "2026-12-11T16:22:45+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/avengersendgame.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -211,7 +211,7 @@
  },
  "avengersinfinitywar": {
   "first_seen": "2026-12-04T15:00:04+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/avengersinfinitywar.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -264,7 +264,7 @@
  },
  "blackpanther2018": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/blackpanther2018.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -278,7 +278,7 @@
  },
  "blackpantherwakandaforever": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/blackpantherwakandaforever.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -438,7 +438,7 @@
  },
  "doctorstrangeinthemultiverseofmadness": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/doctorstrangeinthemultiverseofmadness.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -489,6 +489,19 @@
    "status": "matched",
    "title": "Ebenezer",
    "trailer_youtube_key": "A7lyvgnDuDE"
+  }
+ },
+ "eburawchese": {
+  "first_seen": "2026-12-17T17:30:15+00:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
+  "thumbnail": {
+   "image": "films/eburawchese.jpg",
+   "post_url": "https://t.me/alem_cinema/2384",
+   "posted_at": "2026-12-17T17:30:15+00:00"
+  },
+  "title": "Eburaw Chese",
+  "tmdb": {
+   "status": "skipped_amharic"
   }
  },
  "ebwrawches": {
@@ -588,11 +601,11 @@
  },
  "gushegn": {
   "first_seen": "2026-12-06T18:32:20+00:00",
-  "last_seen": "2026-12-09T14:28:35+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/gushegn.jpg",
-   "post_url": "https://t.me/alem_cinema/2374",
-   "posted_at": "2026-12-06T18:32:20+00:00"
+   "post_url": "https://t.me/alem_cinema/2384",
+   "posted_at": "2026-12-17T17:30:15+00:00"
   },
   "title": "Gushegn",
   "tmdb": {
@@ -813,11 +826,11 @@
  },
  "labora": {
   "first_seen": "2026-11-26T16:40:52+00:00",
-  "last_seen": "2026-11-29T23:34:08+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/labora.jpg",
-   "post_url": "https://t.me/alem_cinema/2361",
-   "posted_at": "2026-11-26T16:40:52+00:00"
+   "post_url": "https://t.me/alem_cinema/2384",
+   "posted_at": "2026-12-17T17:30:15+00:00"
   },
   "title": "Labora",
   "tmdb": {
@@ -929,7 +942,7 @@
  },
  "manunitedvsarsenal": {
   "first_seen": "2026-12-16T22:32:01+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/manunitedvsarsenal.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -956,16 +969,15 @@
  },
  "mayaye": {
   "first_seen": "2026-12-12T15:00:53+00:00",
-  "last_seen": "2026-12-16T11:36:47+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/mayaye.jpg",
-   "post_url": "https://t.me/GastCinema/4960",
-   "posted_at": "2026-12-14T02:23:37+00:00"
+   "post_url": "https://t.me/alem_cinema/2384",
+   "posted_at": "2026-12-17T17:30:15+00:00"
   },
-  "title": "MAYAYE",
+  "title": "Mayaye",
   "tmdb": {
-   "checked_at": "2026-12-13T07:30:30+03:00",
-   "status": "none"
+   "status": "skipped_amharic"
   }
  },
  "mayeye": {
@@ -1261,7 +1273,7 @@
  },
  "thefantasticfourfirststeps": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/thefantasticfourfirststeps.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -1390,7 +1402,7 @@
  },
  "thunderbolts": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-17T16:10:12+03:00",
+  "last_seen": "2026-12-18T01:08:09+03:00",
   "thumbnail": {
    "image": "films/thunderbolts.jpg",
    "post_url": "https://t.me/chewatacinema/107",
