@@ -1,24 +1,8 @@
 {
  "cinema_id": "alem",
- "last_checked": "2026-12-17T08:55:33+03:00",
+ "last_checked": "2026-12-17T16:10:12+03:00",
  "last_error": null,
  "posters": {
-  "2350-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-17T23:57:41+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "The image is a promotional poster for a theatre play titled Gushen, not a showtime schedule.",
-   "post_id": 2350,
-   "post_url": "https://t.me/alem_cinema/2350",
-   "posted_at": "2026-11-17T11:21:09+00:00",
-   "processed_at": "2026-11-17T23:57:41+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "2352-0": {
    "attempts": 1,
    "error": null,

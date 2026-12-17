@@ -1,24 +1,8 @@
 {
  "cinema_id": "garad",
- "last_checked": "2026-12-17T08:55:33+03:00",
+ "last_checked": "2026-12-17T16:10:12+03:00",
  "last_error": null,
  "posters": {
-  "471-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-18T00:18:12+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "Single-film promotional poster without showtimes.",
-   "post_id": 471,
-   "post_url": "https://t.me/garadmulticinema/471",
-   "posted_at": "2026-11-17T09:00:12+00:00",
-   "processed_at": "2026-11-18T00:18:12+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "472-0": {
    "attempts": 2,
    "error": null,
