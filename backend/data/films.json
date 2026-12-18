@@ -154,11 +154,11 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
-   "post_url": "https://t.me/Century_Cinema/2385",
-   "posted_at": "2026-12-17T14:45:26+00:00"
+   "post_url": "https://t.me/garadmulticinema/519",
+   "posted_at": "2026-12-18T15:03:42+00:00"
   },
   "title": "AVENGERS:DOOMSDAY",
   "tmdb": {
@@ -183,7 +183,7 @@
  },
  "avengersendgame": {
   "first_seen": "2026-12-11T16:22:45+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/avengersendgame.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -211,7 +211,7 @@
  },
  "avengersinfinitywar": {
   "first_seen": "2026-12-04T15:00:04+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/avengersinfinitywar.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -264,7 +264,7 @@
  },
  "blackpanther2018": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/blackpanther2018.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -278,7 +278,7 @@
  },
  "blackpantherwakandaforever": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/blackpantherwakandaforever.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -438,7 +438,7 @@
  },
  "doctorstrangeinthemultiverseofmadness": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/doctorstrangeinthemultiverseofmadness.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -527,19 +527,6 @@
    "status": "skipped_amharic"
   }
  },
- "etinu": {
-  "first_seen": "2026-11-15T17:10:29+00:00",
-  "last_seen": "2026-11-18T23:34:43+03:00",
-  "thumbnail": {
-   "image": "films/etinu.jpg",
-   "post_url": "https://t.me/alem_cinema/2349",
-   "posted_at": "2026-11-15T17:10:29+00:00"
-  },
-  "title": "Etinu",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "fockerinlaw": {
   "first_seen": "2026-11-25T17:14:34+00:00",
   "last_seen": "2026-12-14T17:12:30+03:00",
@@ -601,7 +588,7 @@
  },
  "gushegn": {
   "first_seen": "2026-12-06T18:32:20+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/gushegn.jpg",
    "post_url": "https://t.me/alem_cinema/2384",
@@ -826,7 +813,7 @@
  },
  "labora": {
   "first_seen": "2026-11-26T16:40:52+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/labora.jpg",
    "post_url": "https://t.me/alem_cinema/2384",
@@ -942,7 +929,7 @@
  },
  "manunitedvsarsenal": {
   "first_seen": "2026-12-16T22:32:01+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/manunitedvsarsenal.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -969,7 +956,7 @@
  },
  "mayaye": {
   "first_seen": "2026-12-12T15:00:53+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/mayaye.jpg",
    "post_url": "https://t.me/alem_cinema/2384",
@@ -1057,35 +1044,6 @@
   "tmdb": {
    "checked_at": "2026-11-19T10:29:11+03:00",
    "status": "none"
-  }
- },
- "ramayanariseofalegend": {
-  "first_seen": "2026-11-04T16:41:32+00:00",
-  "last_seen": "2026-11-18T23:34:43+03:00",
-  "thumbnail": {
-   "image": "films/ramayanariseofalegend.jpg",
-   "post_url": "https://t.me/Century_Cinema/2357",
-   "posted_at": "2026-11-16T05:04:35+00:00"
-  },
-  "title": "RAMAYANA: RISE OF A LEGEND",
-  "tmdb": {
-   "backdrop_path": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-   "certification": "PG-13",
-   "checked_at": "2026-11-04T22:47:52+03:00",
-   "genres": [
-    "Fantasy",
-    "Action",
-    "Adventure"
-   ],
-   "id": 656908,
-   "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-   "poster_path": "/hz2Hv8tPToHvQ7HaxzqeLvahmcJ.jpg",
-   "rating": null,
-   "release_date": "2026-11-05",
-   "runtime": 195,
-   "status": "matched",
-   "title": "Ramayana: Rise of a Legend",
-   "trailer_youtube_key": "74nF-FWAS6M"
   }
  },
  "residentevil": {
@@ -1273,7 +1231,7 @@
  },
  "thefantasticfourfirststeps": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/thefantasticfourfirststeps.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -1402,7 +1360,7 @@
  },
  "thunderbolts": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-18T15:50:25+03:00",
+  "last_seen": "2026-12-19T01:01:26+03:00",
   "thumbnail": {
    "image": "films/thunderbolts.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -1487,19 +1445,6 @@
    "posted_at": "2026-11-20T02:07:21+00:00"
   },
   "title": "Wengeloch Astaweqachew",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
- "wenjepeasatalakiyu": {
-  "first_seen": "2026-11-15T17:10:29+00:00",
-  "last_seen": "2026-11-18T23:34:43+03:00",
-  "thumbnail": {
-   "image": "films/wenjepeasatalakiyu.jpg",
-   "post_url": "https://t.me/alem_cinema/2349",
-   "posted_at": "2026-11-15T17:10:29+00:00"
-  },
-  "title": "Wenjepe Asatalakiyu",
   "tmdb": {
    "status": "skipped_amharic"
   }
