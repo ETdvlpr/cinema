@@ -125,19 +125,6 @@
    "status": "skipped_amharic"
   }
  },
- "astarakiyu": {
-  "first_seen": "2026-11-15T17:10:29+00:00",
-  "last_seen": "2026-11-19T10:29:11+03:00",
-  "thumbnail": {
-   "image": "films/astarakiyu.jpg",
-   "post_url": "https://t.me/alem_cinema/2349",
-   "posted_at": "2026-11-15T17:10:29+00:00"
-  },
-  "title": "Astarakiyu",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "avengersageofultron": {
   "first_seen": "2026-11-27T15:00:05+00:00",
   "last_seen": "2026-11-28T10:52:44+03:00",
@@ -154,11 +141,11 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
-   "post_url": "https://t.me/garadmulticinema/519",
-   "posted_at": "2026-12-18T15:03:42+00:00"
+   "post_url": "https://t.me/garadmulticinema/520",
+   "posted_at": "2026-12-19T07:02:21+00:00"
   },
   "title": "AVENGERS:DOOMSDAY",
   "tmdb": {
@@ -183,7 +170,7 @@
  },
  "avengersendgame": {
   "first_seen": "2026-12-11T16:22:45+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/avengersendgame.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -192,20 +179,6 @@
   "title": "Avengers: Endgame",
   "tmdb": {
    "checked_at": "2026-12-14T00:42:23+03:00",
-   "status": "none"
-  }
- },
- "avengersendgameencore": {
-  "first_seen": "2026-11-15T19:30:08+00:00",
-  "last_seen": "2026-11-19T10:29:11+03:00",
-  "thumbnail": {
-   "image": "films/avengersendgameencore.jpg",
-   "post_url": "https://t.me/GastCinema/4904",
-   "posted_at": "2026-11-18T18:51:48+00:00"
-  },
-  "title": "Avengers:Endgame:Encore",
-  "tmdb": {
-   "checked_at": "2026-11-16T09:34:14+03:00",
    "status": "none"
   }
  },
@@ -264,7 +237,7 @@
  },
  "blackpanther2018": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/blackpanther2018.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -278,7 +251,7 @@
  },
  "blackpantherwakandaforever": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/blackpantherwakandaforever.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -423,22 +396,9 @@
    "status": "none"
   }
  },
- "desey": {
-  "first_seen": "2026-11-15T17:10:29+00:00",
-  "last_seen": "2026-11-19T10:29:11+03:00",
-  "thumbnail": {
-   "image": "films/desey.jpg",
-   "post_url": "https://t.me/alem_cinema/2349",
-   "posted_at": "2026-11-15T17:10:29+00:00"
-  },
-  "title": "Desey",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "doctorstrangeinthemultiverseofmadness": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/doctorstrangeinthemultiverseofmadness.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -588,7 +548,7 @@
  },
  "gushegn": {
   "first_seen": "2026-12-06T18:32:20+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/gushegn.jpg",
    "post_url": "https://t.me/alem_cinema/2384",
@@ -813,7 +773,7 @@
  },
  "labora": {
   "first_seen": "2026-11-26T16:40:52+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/labora.jpg",
    "post_url": "https://t.me/alem_cinema/2384",
@@ -884,6 +844,15 @@
    "posted_at": "2026-11-20T20:08:04+00:00"
   },
   "title": "Manchester City vs Fulham"
+ },
+ "manchesterunitedvsarsenal": {
+  "first_seen": "2026-12-19T15:14:02+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
+  "title": "Manchester United vs Arsenal",
+  "tmdb": {
+   "checked_at": "2026-12-19T15:14:02+03:00",
+   "status": "none"
+  }
  },
  "manchesterunitedvscoventrycity": {
   "first_seen": "2026-12-04T07:16:58+00:00",
@@ -956,7 +925,7 @@
  },
  "mayaye": {
   "first_seen": "2026-12-12T15:00:53+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/mayaye.jpg",
    "post_url": "https://t.me/alem_cinema/2384",
@@ -1030,20 +999,6 @@
   "title": "Qen Zerafi",
   "tmdb": {
    "status": "skipped_amharic"
-  }
- },
- "ramayana": {
-  "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-11-19T10:29:11+03:00",
-  "thumbnail": {
-   "image": "films/ramayana.jpg",
-   "post_url": "https://t.me/GastCinema/4904",
-   "posted_at": "2026-11-18T18:51:48+00:00"
-  },
-  "title": "Ramayana",
-  "tmdb": {
-   "checked_at": "2026-11-19T10:29:11+03:00",
-   "status": "none"
   }
  },
  "residentevil": {
@@ -1231,7 +1186,7 @@
  },
  "thefantasticfourfirststeps": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-19T08:16:23+03:00",
+  "last_seen": "2026-12-19T15:14:02+03:00",
   "thumbnail": {
    "image": "films/thefantasticfourfirststeps.jpg",
    "post_url": "https://t.me/chewatacinema/107",
@@ -1543,19 +1498,6 @@
    "posted_at": "2026-11-23T03:39:05+00:00"
   },
   "title": "Wondoch Alteweledum",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
- "yesemay": {
-  "first_seen": "2026-11-05T17:31:20+00:00",
-  "last_seen": "2026-11-19T10:29:11+03:00",
-  "thumbnail": {
-   "image": "films/yesemay.jpg",
-   "post_url": "https://t.me/alem_cinema/2349",
-   "posted_at": "2026-11-15T17:10:29+00:00"
-  },
-  "title": "Ye Semay",
   "tmdb": {
    "status": "skipped_amharic"
   }

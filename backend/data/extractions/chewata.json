@@ -1,6 +1,6 @@
 {
  "cinema_id": "chewata",
- "last_checked": "2026-12-19T08:16:23+03:00",
+ "last_checked": "2026-12-19T15:14:02+03:00",
  "last_error": null,
  "posters": {
   "100-0": {
@@ -899,6 +899,34 @@
      "date": "2026-12-20",
      "film_title": "Man United vs Arsenal",
      "film_title_latin": "Man United vs Arsenal",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:30"
+    }
+   ],
+   "status": "ok"
+  },
+  "108-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-19T15:16:16+03:00",
+   "image": "posters/chewata/108-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": "Live Premier League match screening.",
+   "post_id": 108,
+   "post_url": "https://t.me/chewatacinema/108",
+   "posted_at": "2026-12-19T06:35:13+00:00",
+   "processed_at": "2026-12-19T15:16:16+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 0.95,
+     "date": "2026-12-20",
+     "film_title": "Manchester United vs Arsenal",
+     "film_title_latin": "Manchester United vs Arsenal",
      "format": null,
      "hall": null,
      "language": null,
