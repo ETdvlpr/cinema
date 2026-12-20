@@ -1,6 +1,6 @@
 {
  "cinema_id": "alem",
- "last_checked": "2026-12-20T15:22:30+03:00",
+ "last_checked": "2026-12-21T00:39:09+03:00",
  "last_error": null,
  "posters": {
   "2356-0": {
@@ -3040,6 +3040,375 @@
    "rejected": [],
    "showtimes": [],
    "status": "not_schedule"
+  },
+  "2386-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-21T00:39:46+03:00",
+   "image": "posters/alem/2386-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": null,
+   "post_id": 2386,
+   "post_url": "https://t.me/alem_cinema/2386",
+   "posted_at": "2026-12-20T17:14:13+00:00",
+   "processed_at": "2026-12-21T00:39:46+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 0.95,
+     "date": "2026-12-21",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-21",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-21",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "16:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-21",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "18:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-21",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "20:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-22",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-22",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-22",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "16:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-22",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "17:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-22",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-23",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-23",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-23",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "16:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-23",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "17:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-23",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-24",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-24",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "14:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-24",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "16:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-24",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "18:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-24",
+     "film_title": "ማያዬ",
+     "film_title_latin": "Mayaye",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "20:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-21",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-21",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "17:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-21",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-22",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-22",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "20:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-23",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-23",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "20:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-24",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-24",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "17:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-24",
+     "film_title": "ላቦሮ",
+     "film_title_latin": "Laboro",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "19:10"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-22",
+     "film_title": "አልጋ ወራሽ",
+     "film_title_latin": "Alga Werash",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "18:20"
+    },
+    {
+     "confidence": 0.95,
+     "date": "2026-12-23",
+     "film_title": "ጉሹ",
+     "film_title_latin": "Gushu",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "18:20"
+    }
+   ],
+   "status": "ok"
   }
  }
 }
