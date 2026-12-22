@@ -1,6 +1,6 @@
 {
  "cinema_id": "century",
- "last_checked": "2026-12-22T03:39:08+03:00",
+ "last_checked": "2026-12-22T17:06:33+03:00",
  "last_error": null,
  "posters": {
   "2363-0": {
@@ -3172,6 +3172,18 @@
     }
    ],
    "status": "ok"
+  },
+  "2387-0": {
+   "attempts": 0,
+   "error": "all models over quota or overloaded; last error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "first_attempt_at": "2026-12-22T17:06:38+03:00",
+   "image": "posters/century/2387-0.jpg",
+   "index": 0,
+   "post_id": 2387,
+   "post_url": "https://t.me/Century_Cinema/2387",
+   "posted_at": "2026-12-22T12:41:00+00:00",
+   "processed_at": "2026-12-22T17:06:38+03:00",
+   "status": "error"
   }
  }
 }

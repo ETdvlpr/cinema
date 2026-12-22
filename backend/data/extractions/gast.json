@@ -1,6 +1,6 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-12-22T03:39:08+03:00",
+ "last_checked": "2026-12-22T17:06:33+03:00",
  "last_error": null,
  "posters": {
   "4908-0": {
@@ -8792,6 +8792,22 @@
    "post_url": "https://t.me/GastCinema/4981",
    "posted_at": "2026-12-21T15:26:24+00:00",
    "processed_at": "2026-12-21T18:28:56+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
+  },
+  "4982-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-22T17:06:53+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "This image is a single-film promotional poster and does not contain any showtime schedules.",
+   "post_id": 4982,
+   "post_url": "https://t.me/GastCinema/4982",
+   "posted_at": "2026-12-22T09:45:33+00:00",
+   "processed_at": "2026-12-22T17:06:53+03:00",
    "rejected": [],
    "showtimes": [],
    "status": "not_schedule"

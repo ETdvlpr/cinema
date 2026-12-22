@@ -1,24 +1,8 @@
 {
  "cinema_id": "garad",
- "last_checked": "2026-12-22T03:39:08+03:00",
+ "last_checked": "2026-12-22T17:06:33+03:00",
  "last_error": null,
  "posters": {
-  "478-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-22T22:44:18+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-latest",
-   "notes": "Promotional poster for Avengers: Doomsday without screening times.",
-   "post_id": 478,
-   "post_url": "https://t.me/garadmulticinema/478",
-   "posted_at": "2026-11-22T10:01:00+00:00",
-   "processed_at": "2026-11-22T22:44:18+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "480-0": {
    "attempts": 1,
    "error": null,
