@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:28:53+03:00",
+ "generated_at": "2026-12-22T03:39:08+03:00",
  "timezone": "Africa/Addis_Ababa",
  "cinemas": [
   {
@@ -7,7 +7,7 @@
    "name": "Alem Cinema",
    "channel_url": "https://t.me/alem_cinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Alem+Cinema%2C+Addis+Ababa",
-   "last_checked": "2026-12-21T18:28:53+03:00",
+   "last_checked": "2026-12-22T03:39:08+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-20T17:14:13+00:00",
    "latest_poster": {
@@ -17,110 +17,6 @@
     "status": "ok"
    },
    "showtimes": [
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "ማያዬ",
-     "film_title_latin": "Mayaye",
-     "format": null,
-     "hall": null,
-     "language": null,
-     "price_birr": null,
-     "time": "13:00",
-     "poster": "posters/alem/2386-0.jpg",
-     "post_url": "https://t.me/alem_cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "ማያዬ",
-     "film_title_latin": "Mayaye",
-     "format": null,
-     "hall": null,
-     "language": null,
-     "price_birr": null,
-     "time": "14:00",
-     "poster": "posters/alem/2386-0.jpg",
-     "post_url": "https://t.me/alem_cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "ላቦሮ",
-     "film_title_latin": "Laboro",
-     "format": null,
-     "hall": null,
-     "language": null,
-     "price_birr": null,
-     "time": "15:00",
-     "poster": "posters/alem/2386-0.jpg",
-     "post_url": "https://t.me/alem_cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "ማያዬ",
-     "film_title_latin": "Mayaye",
-     "format": null,
-     "hall": null,
-     "language": null,
-     "price_birr": null,
-     "time": "16:10",
-     "poster": "posters/alem/2386-0.jpg",
-     "post_url": "https://t.me/alem_cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "ላቦሮ",
-     "film_title_latin": "Laboro",
-     "format": null,
-     "hall": null,
-     "language": null,
-     "price_birr": null,
-     "time": "17:10",
-     "poster": "posters/alem/2386-0.jpg",
-     "post_url": "https://t.me/alem_cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "ማያዬ",
-     "film_title_latin": "Mayaye",
-     "format": null,
-     "hall": null,
-     "language": null,
-     "price_birr": null,
-     "time": "18:20",
-     "poster": "posters/alem/2386-0.jpg",
-     "post_url": "https://t.me/alem_cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "ላቦሮ",
-     "film_title_latin": "Laboro",
-     "format": null,
-     "hall": null,
-     "language": null,
-     "price_birr": null,
-     "time": "19:10",
-     "poster": "posters/alem/2386-0.jpg",
-     "post_url": "https://t.me/alem_cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "ማያዬ",
-     "film_title_latin": "Mayaye",
-     "format": null,
-     "hall": null,
-     "language": null,
-     "price_birr": null,
-     "time": "20:20",
-     "poster": "posters/alem/2386-0.jpg",
-     "post_url": "https://t.me/alem_cinema/2386"
-    },
     {
      "confidence": 0.95,
      "date": "2026-12-22",
@@ -440,7 +336,7 @@
    "name": "Century Cinema",
    "channel_url": "https://t.me/Century_Cinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Century+Cinema%2C+Century+Mall%2C+Addis+Ababa",
-   "last_checked": "2026-12-21T18:28:53+03:00",
+   "last_checked": "2026-12-22T03:39:08+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-19T17:39:47+00:00",
    "latest_poster": {
@@ -450,97 +346,6 @@
     "status": "ok"
    },
    "showtimes": [
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "C3",
-     "language": null,
-     "price_birr": null,
-     "time": "11:00",
-     "poster": "posters/century/2386-0.jpg",
-     "post_url": "https://t.me/Century_Cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "C1",
-     "language": null,
-     "price_birr": null,
-     "time": "12:00",
-     "poster": "posters/century/2386-0.jpg",
-     "post_url": "https://t.me/Century_Cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "C3",
-     "language": null,
-     "price_birr": null,
-     "time": "14:00",
-     "poster": "posters/century/2386-0.jpg",
-     "post_url": "https://t.me/Century_Cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "C1",
-     "language": null,
-     "price_birr": null,
-     "time": "15:00",
-     "poster": "posters/century/2386-0.jpg",
-     "post_url": "https://t.me/Century_Cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "C3",
-     "language": null,
-     "price_birr": null,
-     "time": "17:00",
-     "poster": "posters/century/2386-0.jpg",
-     "post_url": "https://t.me/Century_Cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "C1",
-     "language": null,
-     "price_birr": null,
-     "time": "18:00",
-     "poster": "posters/century/2386-0.jpg",
-     "post_url": "https://t.me/Century_Cinema/2386"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "C3",
-     "language": null,
-     "price_birr": null,
-     "time": "19:45",
-     "poster": "posters/century/2386-0.jpg",
-     "post_url": "https://t.me/Century_Cinema/2386"
-    },
     {
      "confidence": 0.95,
      "date": "2026-12-22",
@@ -821,7 +626,7 @@
    "name": "GAST Cinema",
    "channel_url": "https://t.me/GastCinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=GAST+Cinema%2C+Addis+Ababa",
-   "last_checked": "2026-12-21T18:28:53+03:00",
+   "last_checked": "2026-12-22T03:39:08+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-21T04:18:51+00:00",
    "latest_poster": {
@@ -831,240 +636,6 @@
     "status": "ok"
    },
    "showtimes": [
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 2",
-     "language": null,
-     "price_birr": null,
-     "time": "12:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "THE ODYSSEY",
-     "film_title_latin": "The Odyssey",
-     "format": "2D",
-     "hall": "GOLD 4",
-     "language": null,
-     "price_birr": null,
-     "time": "12:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "GOLD 2",
-     "language": null,
-     "price_birr": null,
-     "time": "12:30",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 1",
-     "language": null,
-     "price_birr": null,
-     "time": "13:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "GOLD 3",
-     "language": null,
-     "price_birr": null,
-     "time": "14:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 2",
-     "language": null,
-     "price_birr": null,
-     "time": "15:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "THE ODYSSEY",
-     "film_title_latin": "The Odyssey",
-     "format": "2D",
-     "hall": "GOLD 4",
-     "language": null,
-     "price_birr": null,
-     "time": "15:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "GOLD 2",
-     "language": null,
-     "price_birr": null,
-     "time": "15:30",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 1",
-     "language": null,
-     "price_birr": null,
-     "time": "16:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "GOLD 3",
-     "language": null,
-     "price_birr": null,
-     "time": "17:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 2",
-     "language": null,
-     "price_birr": null,
-     "time": "18:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "THE ODYSSEY",
-     "film_title_latin": "The Odyssey",
-     "format": "2D",
-     "hall": "GOLD 4",
-     "language": null,
-     "price_birr": null,
-     "time": "18:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 1",
-     "language": null,
-     "price_birr": null,
-     "time": "19:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "GOLD 2",
-     "language": null,
-     "price_birr": null,
-     "time": "19:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "GOLD 3",
-     "language": null,
-     "price_birr": null,
-     "time": "20:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 2",
-     "language": null,
-     "price_birr": null,
-     "time": "21:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "THE ODYSSEY",
-     "film_title_latin": "The Odyssey",
-     "format": "2D",
-     "hall": "GOLD 4",
-     "language": null,
-     "price_birr": null,
-     "time": "21:00",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
-    {
-     "confidence": 1.0,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS:DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "GOLD 2",
-     "language": null,
-     "price_birr": null,
-     "time": "21:30",
-     "poster": "posters/gast/4977-0.jpg",
-     "post_url": "https://t.me/GastCinema/4977"
-    },
     {
      "confidence": 1.0,
      "date": "2026-12-22",
@@ -1540,7 +1111,7 @@
    "name": "Laphto Chewata Cinema",
    "channel_url": "https://t.me/chewatacinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Laphto+Mall%2C+Addis+Ababa",
-   "last_checked": "2026-12-21T18:28:53+03:00",
+   "last_checked": "2026-12-22T03:39:08+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-20T19:51:28+00:00",
    "latest_poster": {
@@ -1550,71 +1121,6 @@
     "status": "ok"
    },
    "showtimes": [
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "How to Rob a Bank",
-     "film_title_latin": "How to Rob a Bank",
-     "format": null,
-     "hall": "C1",
-     "language": null,
-     "price_birr": null,
-     "time": "13:00",
-     "poster": "posters/chewata/109-0.jpg",
-     "post_url": "https://t.me/chewatacinema/109"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "Avengers: Endgame",
-     "film_title_latin": "Avengers: Endgame",
-     "format": null,
-     "hall": "VIP",
-     "language": null,
-     "price_birr": null,
-     "time": "13:30",
-     "poster": "posters/chewata/109-0.jpg",
-     "post_url": "https://t.me/chewatacinema/109"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "Doctor Strange in the Multiverse of Madness",
-     "film_title_latin": "Doctor Strange in the Multiverse of Madness",
-     "format": null,
-     "hall": "C1",
-     "language": null,
-     "price_birr": null,
-     "time": "15:30",
-     "poster": "posters/chewata/109-0.jpg",
-     "post_url": "https://t.me/chewatacinema/109"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "The Mongoose",
-     "film_title_latin": "The Mongoose",
-     "format": null,
-     "hall": "VIP",
-     "language": null,
-     "price_birr": null,
-     "time": "17:00",
-     "poster": "posters/chewata/109-0.jpg",
-     "post_url": "https://t.me/chewatacinema/109"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "Thunderbolts*",
-     "film_title_latin": "Thunderbolts*",
-     "format": null,
-     "hall": "C1",
-     "language": null,
-     "price_birr": null,
-     "time": "18:00",
-     "poster": "posters/chewata/109-0.jpg",
-     "post_url": "https://t.me/chewatacinema/109"
-    },
     {
      "confidence": 0.95,
      "date": "2026-12-22",
@@ -1817,122 +1323,18 @@
    "name": "Garad Multi Cinema",
    "channel_url": "https://t.me/garadmulticinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Garad+Multi+Cinema%2C+Addis+Ababa",
-   "last_checked": "2026-12-21T18:28:53+03:00",
+   "last_checked": "2026-12-22T03:39:08+03:00",
    "last_error": null,
-   "latest_schedule_posted_at": "2026-12-20T14:07:42+00:00",
+   "latest_schedule_posted_at": "2026-12-21T15:29:28+00:00",
    "latest_poster": {
-    "image": "posters/garad/523-0.jpg",
-    "post_url": "https://t.me/garadmulticinema/523",
-    "posted_at": "2026-12-20T14:07:42+00:00",
+    "image": "posters/garad/529-0.jpg",
+    "post_url": "https://t.me/garadmulticinema/529",
+    "posted_at": "2026-12-21T15:29:28+00:00",
     "status": "ok"
    },
    "showtimes": [
     {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 2",
-     "language": null,
-     "price_birr": null,
-     "time": "11:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 1",
-     "language": null,
-     "price_birr": null,
-     "time": "12:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 2",
-     "language": null,
-     "price_birr": null,
-     "time": "14:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 1",
-     "language": null,
-     "price_birr": null,
-     "time": "15:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 2",
-     "language": null,
-     "price_birr": null,
-     "time": "17:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 1",
-     "language": null,
-     "price_birr": null,
-     "time": "18:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 2",
-     "language": null,
-     "price_birr": null,
-     "time": "20:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
-    },
-    {
-     "confidence": 0.95,
-     "date": "2026-12-21",
-     "film_title": "AVENGERS: DOOMSDAY",
-     "film_title_latin": "Avengers: Doomsday",
-     "format": "2D",
-     "hall": "CINEMA 1",
-     "language": null,
-     "price_birr": null,
-     "time": "21:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
-    },
-    {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-22",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -1941,11 +1343,11 @@
      "language": null,
      "price_birr": null,
      "time": "11:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-22",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -1954,11 +1356,11 @@
      "language": null,
      "price_birr": null,
      "time": "12:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-22",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -1967,11 +1369,11 @@
      "language": null,
      "price_birr": null,
      "time": "14:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-22",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -1980,11 +1382,11 @@
      "language": null,
      "price_birr": null,
      "time": "15:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-22",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -1993,11 +1395,11 @@
      "language": null,
      "price_birr": null,
      "time": "17:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-22",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2006,11 +1408,11 @@
      "language": null,
      "price_birr": null,
      "time": "18:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-22",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2019,11 +1421,11 @@
      "language": null,
      "price_birr": null,
      "time": "20:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-22",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2032,11 +1434,11 @@
      "language": null,
      "price_birr": null,
      "time": "21:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-23",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2045,11 +1447,11 @@
      "language": null,
      "price_birr": null,
      "time": "11:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-23",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2058,11 +1460,11 @@
      "language": null,
      "price_birr": null,
      "time": "12:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-23",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2071,11 +1473,11 @@
      "language": null,
      "price_birr": null,
      "time": "14:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-23",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2084,11 +1486,11 @@
      "language": null,
      "price_birr": null,
      "time": "15:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-23",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2097,11 +1499,11 @@
      "language": null,
      "price_birr": null,
      "time": "17:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-23",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2110,11 +1512,11 @@
      "language": null,
      "price_birr": null,
      "time": "18:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-23",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2123,11 +1525,11 @@
      "language": null,
      "price_birr": null,
      "time": "20:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     },
     {
-     "confidence": 0.95,
+     "confidence": 0.99,
      "date": "2026-12-23",
      "film_title": "AVENGERS: DOOMSDAY",
      "film_title_latin": "Avengers: Doomsday",
@@ -2136,8 +1538,8 @@
      "language": null,
      "price_birr": null,
      "time": "21:00",
-     "poster": "posters/garad/523-0.jpg",
-     "post_url": "https://t.me/garadmulticinema/523"
+     "poster": "posters/garad/529-0.jpg",
+     "post_url": "https://t.me/garadmulticinema/529"
     }
    ]
   }
@@ -2253,21 +1655,6 @@
    "backdrop_path": null,
    "thumbnail": "films/deadpoolwolverine.jpg"
   },
-  "doctorstrangeinthemultiverseofmadness": {
-   "title": "Doctor Strange in the Multiverse of Madness",
-   "overview": null,
-   "release_date": null,
-   "runtime": null,
-   "genres": [],
-   "rating": null,
-   "certification": null,
-   "tmdb_id": null,
-   "tmdb_url": null,
-   "trailer_url": null,
-   "poster_path": null,
-   "backdrop_path": null,
-   "thumbnail": "films/doctorstrangeinthemultiverseofmadness.jpg"
-  },
   "gushu": {
    "title": "Gushu",
    "overview": null,
@@ -2346,24 +1733,6 @@
    "poster_path": null,
    "backdrop_path": null,
    "thumbnail": "films/thefantasticfourfirststeps.jpg"
-  },
-  "themongoose": {
-   "title": "The Mongoose",
-   "overview": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
-   "release_date": "2026-10-29",
-   "runtime": 99,
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "rating": null,
-   "certification": "R",
-   "tmdb_id": 1294189,
-   "tmdb_url": "https://www.themoviedb.org/movie/1294189",
-   "trailer_url": "https://www.youtube.com/watch?v=aHrMFtt40_Q",
-   "poster_path": "/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-   "backdrop_path": "/iRIhPqqoUHiFBxn8oYf3gCQnaKk.jpg",
-   "thumbnail": "films/themongoose.jpg"
   },
   "theodyssey": {
    "title": "The Odyssey",
