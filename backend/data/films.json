@@ -128,13 +128,13 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-23T16:52:31+03:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
-   "post_url": "https://t.me/garadmulticinema/529",
-   "posted_at": "2026-12-21T15:29:28+00:00"
+   "post_url": "https://t.me/GastCinema/4991",
+   "posted_at": "2026-12-23T18:08:06+00:00"
   },
-  "title": "Avengers: Doomsday",
+  "title": "AVENGERS: DOOMSDAY",
   "tmdb": {
    "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "certification": "PG-13",
@@ -171,7 +171,7 @@
  },
  "avengersinfinitywar": {
   "first_seen": "2026-12-04T15:00:04+00:00",
-  "last_seen": "2026-12-23T16:52:31+03:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
   "thumbnail": {
    "image": "films/avengersinfinitywar.jpg",
    "post_url": "https://t.me/chewatacinema/109",
@@ -361,7 +361,7 @@
  },
  "deadpoolwolverine": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-23T16:52:31+03:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
   "thumbnail": {
    "image": "films/deadpoolwolverine.jpg",
    "post_url": "https://t.me/chewatacinema/109",
@@ -386,6 +386,16 @@
    "checked_at": "2026-12-21T08:44:08+03:00",
    "status": "none"
   }
+ },
+ "dune": {
+  "first_seen": "2026-12-23T13:00:05+00:00",
+  "last_seen": "2026-12-23T13:00:05+00:00",
+  "thumbnail": {
+   "image": "films/dune.jpg",
+   "post_url": "https://t.me/garadmulticinema/531",
+   "posted_at": "2026-12-23T13:00:05+00:00"
+  },
+  "title": "Dune"
  },
  "ebenezer": {
   "first_seen": "2026-11-11T19:39:50+00:00",
@@ -649,7 +659,7 @@
  },
  "howtorobabank": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-12-23T16:52:31+03:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
   "thumbnail": {
    "image": "films/howtorobabank.jpg",
    "post_url": "https://t.me/chewatacinema/109",
@@ -681,8 +691,8 @@
   "last_seen": "2026-12-06T14:00:26+00:00",
   "thumbnail": {
    "image": "films/iceageboilingpoint.jpg",
-   "post_url": "https://t.me/garadmulticinema/529",
-   "posted_at": "2026-12-21T15:29:28+00:00"
+   "post_url": "https://t.me/garadmulticinema/531",
+   "posted_at": "2026-12-23T13:00:05+00:00"
   },
   "title": "Ice Age: Boiling Point"
  },
@@ -708,6 +718,36 @@
    "posted_at": "2026-12-21T15:29:28+00:00"
   },
   "title": "Jumanji"
+ },
+ "jumanjiopenworld": {
+  "first_seen": "2026-12-23T18:08:06+00:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
+  "thumbnail": {
+   "image": "films/jumanjiopenworld.jpg",
+   "post_url": "https://t.me/GastCinema/4991",
+   "posted_at": "2026-12-23T18:08:06+00:00"
+  },
+  "title": "Jumanji Open World",
+  "tmdb": {
+   "backdrop_path": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+   "certification": "PG-13",
+   "checked_at": "2026-12-24T01:59:29+03:00",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Action"
+   ],
+   "id": 1260649,
+   "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+   "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+   "rating": 7.6,
+   "release_date": "2026-12-23",
+   "runtime": 121,
+   "status": "matched",
+   "title": "Jumanji: Open World",
+   "trailer_youtube_key": "zhApeaHMvfs"
+  }
  },
  "kiknenteyeqechignlinager": {
   "first_seen": "2026-11-26T16:40:52+00:00",
@@ -750,7 +790,7 @@
  },
  "laboro": {
   "first_seen": "2026-11-27T16:16:13+00:00",
-  "last_seen": "2026-12-23T16:52:31+03:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
   "thumbnail": {
    "image": "films/laboro.jpg",
    "post_url": "https://t.me/alem_cinema/2386",
@@ -864,7 +904,7 @@
  },
  "mayaye": {
   "first_seen": "2026-12-12T15:00:53+00:00",
-  "last_seen": "2026-12-23T16:52:31+03:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
   "thumbnail": {
    "image": "films/mayaye.jpg",
    "post_url": "https://t.me/alem_cinema/2386",
@@ -893,8 +933,8 @@
   "last_seen": "2026-11-27T15:00:05+00:00",
   "thumbnail": {
    "image": "films/narnia.jpg",
-   "post_url": "https://t.me/garadmulticinema/494",
-   "posted_at": "2026-12-06T14:00:26+00:00"
+   "post_url": "https://t.me/garadmulticinema/531",
+   "posted_at": "2026-12-23T13:00:05+00:00"
   },
   "title": "Narnia"
  },
@@ -1085,6 +1125,37 @@
    "trailer_youtube_key": "Xt4X4FvXk2A"
   }
  },
+ "theangrybirdsmovie3": {
+  "first_seen": "2026-12-23T18:08:06+00:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
+  "thumbnail": {
+   "image": "films/theangrybirdsmovie3.jpg",
+   "post_url": "https://t.me/GastCinema/4991",
+   "posted_at": "2026-12-23T18:08:06+00:00"
+  },
+  "title": "THE ANGRY BIRDS MOVIE 3",
+  "tmdb": {
+   "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+   "certification": "PG",
+   "checked_at": "2026-12-24T01:59:29+03:00",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ],
+   "id": 1300926,
+   "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+   "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+   "rating": null,
+   "release_date": "2026-12-23",
+   "runtime": 96,
+   "status": "matched",
+   "title": "The Angry Birds Movie 3",
+   "trailer_youtube_key": "a9DB_aUMzME"
+  }
+ },
  "thebeast": {
   "first_seen": "2026-11-15T19:30:08+00:00",
   "last_seen": "2026-12-12T12:37:56+03:00",
@@ -1254,7 +1325,7 @@
  },
  "thunderbolts": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-23T16:52:31+03:00",
+  "last_seen": "2026-12-24T01:59:29+03:00",
   "thumbnail": {
    "image": "films/thunderbolts.jpg",
    "post_url": "https://t.me/chewatacinema/109",
