@@ -1,24 +1,8 @@
 {
  "cinema_id": "garad",
- "last_checked": "2026-12-23T09:04:33+03:00",
+ "last_checked": "2026-12-23T16:52:31+03:00",
  "last_error": null,
  "posters": {
-  "480-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-24T02:55:52+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "This image is a single-film promotional poster, not a showtime schedule.",
-   "post_id": 480,
-   "post_url": "https://t.me/garadmulticinema/480",
-   "posted_at": "2026-11-23T13:06:14+00:00",
-   "processed_at": "2026-11-24T12:57:04+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "481-0": {
    "attempts": 1,
    "error": null,
@@ -4536,6 +4520,18 @@
     }
    ],
    "status": "ok"
+  },
+  "531-0": {
+   "attempts": 0,
+   "error": "all models over quota or overloaded; last error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "first_attempt_at": "2026-12-23T16:52:35+03:00",
+   "image": "posters/garad/531-0.jpg",
+   "index": 0,
+   "post_id": 531,
+   "post_url": "https://t.me/garadmulticinema/531",
+   "posted_at": "2026-12-23T13:00:05+00:00",
+   "processed_at": "2026-12-23T16:52:35+03:00",
+   "status": "error"
   }
  }
 }
