@@ -1,24 +1,8 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-12-24T09:09:55+03:00",
+ "last_checked": "2026-12-24T16:56:47+03:00",
  "last_error": null,
  "posters": {
-  "4910-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-25T01:28:59+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "This is a single-film promotional poster for Disney's Hexed, not a showtime schedule.",
-   "post_id": 4910,
-   "post_url": "https://t.me/GastCinema/4910",
-   "posted_at": "2026-11-24T10:43:15+00:00",
-   "processed_at": "2026-11-25T01:28:59+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "4911-0": {
    "attempts": 1,
    "error": null,
@@ -8747,6 +8731,22 @@
     }
    ],
    "status": "ok"
+  },
+  "4993-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-24T16:57:05+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "This image is an announcement/promo regarding a special post-credit scene for Avengers: Doomsday, not a schedule of showtimes.",
+   "post_id": 4993,
+   "post_url": "https://t.me/GastCinema/4993",
+   "posted_at": "2026-12-24T11:30:14+00:00",
+   "processed_at": "2026-12-24T16:57:05+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   }
  }
 }

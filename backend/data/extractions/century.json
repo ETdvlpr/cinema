@@ -1,6 +1,6 @@
 {
  "cinema_id": "century",
- "last_checked": "2026-12-24T09:09:55+03:00",
+ "last_checked": "2026-12-24T16:56:47+03:00",
  "last_error": null,
  "posters": {
   "2364-0": {
@@ -3127,6 +3127,44 @@
     }
    ],
    "status": "ok"
+  },
+  "2390-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-24T16:56:49+03:00",
+   "image": "posters/century/2390-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "The poster promotes a special BTS screening event on January 3, 2027 with pricing for regular and on-door.",
+   "post_id": 2390,
+   "post_url": "https://t.me/Century_Cinema/2390",
+   "posted_at": "2026-12-24T13:01:42+00:00",
+   "processed_at": "2026-12-24T16:56:49+03:00",
+   "rejected": [
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "gregorian",
+      "day": 3,
+      "film_title": "BTS SCREENING EVENT",
+      "film_title_latin": "BTS Screening Event",
+      "format": null,
+      "hall": "Century Cinema",
+      "hour": 0,
+      "language": null,
+      "minute": 0,
+      "month": 1,
+      "period": "unknown",
+      "price_birr": 450.0,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2027
+     },
+     "reason": "time outside screening hours"
+    }
+   ],
+   "showtimes": [],
+   "status": "unreadable"
   }
  }
 }

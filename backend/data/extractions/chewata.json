@@ -1,6 +1,6 @@
 {
  "cinema_id": "chewata",
- "last_checked": "2026-12-24T09:09:55+03:00",
+ "last_checked": "2026-12-24T16:56:47+03:00",
  "last_error": null,
  "posters": {
   "100-0": {
@@ -1169,6 +1169,34 @@
      "language": null,
      "price_birr": null,
      "time": "13:30"
+    }
+   ],
+   "status": "ok"
+  },
+  "110-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-24T16:56:54+03:00",
+   "image": "posters/chewata/110-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": "Single event advertisement for the festival screening at Laphto Chewata Cinema.",
+   "post_id": 110,
+   "post_url": "https://t.me/chewatacinema/110",
+   "posted_at": "2026-12-24T12:27:44+00:00",
+   "processed_at": "2026-12-24T16:56:54+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 1.0,
+     "date": "2026-12-27",
+     "film_title": "Addis Video Art Festival",
+     "film_title_latin": "Addis Video Art Festival",
+     "format": null,
+     "hall": null,
+     "language": null,
+     "price_birr": null,
+     "time": "15:00"
     }
    ],
    "status": "ok"
