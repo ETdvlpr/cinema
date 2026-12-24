@@ -40,8 +40,13 @@
  },
  "addisvideoartfestival": {
   "first_seen": "2026-12-24T16:56:47+03:00",
-  "last_seen": "2026-12-24T16:56:47+03:00",
-  "title": "Addis Video Art Festival",
+  "last_seen": "2026-12-25T01:58:06+03:00",
+  "thumbnail": {
+   "image": "films/addisvideoartfestival.jpg",
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
+  },
+  "title": "ADDIS VIDEO ART FESTIVAL",
   "tmdb": {
    "checked_at": "2026-12-24T16:56:47+03:00",
    "status": "none"
@@ -82,6 +87,33 @@
    "status": "skipped_amharic"
   }
  },
+ "allofasudden": {
+  "first_seen": "2026-12-24T19:56:23+00:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
+  "thumbnail": {
+   "image": "films/allofasudden.jpg",
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
+  },
+  "title": "All of a Sudden",
+  "tmdb": {
+   "backdrop_path": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+   "certification": "PG-13",
+   "checked_at": "2026-12-25T01:58:06+03:00",
+   "genres": [
+    "Drama"
+   ],
+   "id": 1476614,
+   "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+   "poster_path": "/8G7NkGFbUzsdngfDTYU3tlgKkVp.jpg",
+   "rating": 7.8,
+   "release_date": "2026-06-19",
+   "runtime": 196,
+   "status": "matched",
+   "title": "All of a Sudden",
+   "trailer_youtube_key": "ryMtR8BvkA0"
+  }
+ },
  "anteneh": {
   "first_seen": "2026-10-18T17:47:52+00:00",
   "last_seen": "2026-11-26T11:23:36+03:00",
@@ -93,6 +125,35 @@
   "title": "Anteneh",
   "tmdb": {
    "status": "skipped_amharic"
+  }
+ },
+ "apocalypseznewworld": {
+  "first_seen": "2026-12-24T19:56:23+00:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
+  "thumbnail": {
+   "image": "films/apocalypseznewworld.jpg",
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
+  },
+  "title": "Apocalypse Z: New World",
+  "tmdb": {
+   "backdrop_path": "/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+   "certification": "R",
+   "checked_at": "2026-12-25T01:58:06+03:00",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Horror"
+   ],
+   "id": 1507696,
+   "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+   "poster_path": "/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+   "rating": 6.1,
+   "release_date": "2026-10-09",
+   "runtime": 96,
+   "status": "matched",
+   "title": "Apocalypse Z: New World",
+   "trailer_youtube_key": "ZOSw6sx43fA"
   }
  },
  "arso": {
@@ -137,11 +198,11 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-24T16:56:47+03:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
-   "post_url": "https://t.me/GastCinema/4991",
-   "posted_at": "2026-12-23T18:08:06+00:00"
+   "post_url": "https://t.me/garadmulticinema/533",
+   "posted_at": "2026-12-24T14:00:12+00:00"
   },
   "title": "AVENGERS: DOOMSDAY",
   "tmdb": {
@@ -327,6 +388,34 @@
    "trailer_youtube_key": "OGO4Mqvo3jI"
   }
  },
+ "clubkid": {
+  "first_seen": "2026-12-24T19:56:23+00:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
+  "thumbnail": {
+   "image": "films/clubkid.jpg",
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
+  },
+  "title": "Club Kid",
+  "tmdb": {
+   "backdrop_path": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+   "certification": "R",
+   "checked_at": "2026-12-25T01:58:06+03:00",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "id": 1585239,
+   "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+   "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+   "rating": 7.9,
+   "release_date": "2026-11-04",
+   "runtime": 122,
+   "status": "matched",
+   "title": "Club Kid",
+   "trailer_youtube_key": "guKEdb_iRXw"
+  }
+ },
  "comingsoonmovie2": {
   "first_seen": "2026-11-27T15:00:05+00:00",
   "last_seen": "2026-11-27T15:00:05+00:00",
@@ -402,6 +491,34 @@
    "posted_at": "2026-12-23T13:00:05+00:00"
   },
   "title": "Dune"
+ },
+ "dunepartone": {
+  "first_seen": "2026-12-24T19:56:23+00:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
+  "thumbnail": {
+   "image": "films/dunepartone.jpg",
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
+  },
+  "title": "Dune: Part One",
+  "tmdb": {
+   "checked_at": "2026-12-25T01:58:06+03:00",
+   "status": "none"
+  }
+ },
+ "duneparttwo": {
+  "first_seen": "2026-12-24T19:56:23+00:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
+  "thumbnail": {
+   "image": "films/duneparttwo.jpg",
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
+  },
+  "title": "Dune: Part Two",
+  "tmdb": {
+   "checked_at": "2026-12-25T01:58:06+03:00",
+   "status": "none"
+  }
  },
  "ebenezer": {
   "first_seen": "2026-11-11T19:39:50+00:00",
@@ -727,7 +844,7 @@
  },
  "jumanjiopenworld": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-24T16:56:47+03:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
   "thumbnail": {
    "image": "films/jumanjiopenworld.jpg",
    "post_url": "https://t.me/GastCinema/4991",
@@ -986,6 +1103,36 @@
    "status": "skipped_amharic"
   }
  },
+ "raygunn": {
+  "first_seen": "2026-12-24T19:56:23+00:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
+  "thumbnail": {
+   "image": "films/raygunn.jpg",
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
+  },
+  "title": "Ray Gunn",
+  "tmdb": {
+   "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+   "certification": "PG",
+   "checked_at": "2026-12-25T01:58:06+03:00",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Crime",
+    "Mystery"
+   ],
+   "id": 940009,
+   "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+   "rating": 7.9,
+   "release_date": "2026-12-02",
+   "runtime": 120,
+   "status": "matched",
+   "title": "Ray Gunn",
+   "trailer_youtube_key": "VL-xjzQFWsY"
+  }
+ },
  "residentevil": {
   "first_seen": "2026-10-05T15:00:04+00:00",
   "last_seen": "2026-12-03T10:27:43+03:00",
@@ -1133,7 +1280,7 @@
  },
  "theangrybirdsmovie3": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-24T16:56:47+03:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
   "thumbnail": {
    "image": "films/theangrybirdsmovie3.jpg",
    "post_url": "https://t.me/GastCinema/4991",
@@ -1455,13 +1602,13 @@
  },
  "wildwood": {
   "first_seen": "2026-12-09T19:43:12+00:00",
-  "last_seen": "2026-12-16T11:36:47+03:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
   "thumbnail": {
    "image": "films/wildwood.jpg",
-   "post_url": "https://t.me/GastCinema/4960",
-   "posted_at": "2026-12-14T02:23:37+00:00"
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
   },
-  "title": "WILDWOOD",
+  "title": "Wildwood",
   "tmdb": {
    "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
    "certification": "PG-13",
@@ -1493,6 +1640,33 @@
   "title": "Wondoch Alteweledum",
   "tmdb": {
    "status": "skipped_amharic"
+  }
+ },
+ "youcanseeeverything": {
+  "first_seen": "2026-12-24T19:56:23+00:00",
+  "last_seen": "2026-12-25T01:58:06+03:00",
+  "thumbnail": {
+   "image": "films/youcanseeeverything.jpg",
+   "post_url": "https://t.me/chewatacinema/111",
+   "posted_at": "2026-12-24T19:56:23+00:00"
+  },
+  "title": "You Can See Everything",
+  "tmdb": {
+   "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "certification": "R",
+   "checked_at": "2026-12-25T01:58:06+03:00",
+   "genres": [
+    "Documentary"
+   ],
+   "id": 1765072,
+   "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+   "rating": 8.3,
+   "release_date": "2026-10-16",
+   "runtime": 175,
+   "status": "matched",
+   "title": "You Can See Everything",
+   "trailer_youtube_key": "HvW_N5p1q44"
   }
  }
 }

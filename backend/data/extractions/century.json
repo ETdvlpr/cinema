@@ -1,6 +1,6 @@
 {
  "cinema_id": "century",
- "last_checked": "2026-12-24T16:56:47+03:00",
+ "last_checked": "2026-12-25T01:58:06+03:00",
  "last_error": null,
  "posters": {
   "2364-0": {
@@ -3165,6 +3165,22 @@
    ],
    "showtimes": [],
    "status": "unreadable"
+  },
+  "2392-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-25T01:58:36+03:00",
+   "image": null,
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": null,
+   "post_id": 2392,
+   "post_url": "https://t.me/Century_Cinema/2392",
+   "posted_at": "2026-12-24T17:41:56+00:00",
+   "processed_at": "2026-12-25T01:58:36+03:00",
+   "rejected": [],
+   "showtimes": [],
+   "status": "not_schedule"
   }
  }
 }
