@@ -40,7 +40,7 @@
  },
  "addisvideoartfestival": {
   "first_seen": "2026-12-24T16:56:47+03:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/addisvideoartfestival.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -129,7 +129,7 @@
  },
  "apocalypseznewworld": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/apocalypseznewworld.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -198,13 +198,13 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
-   "post_url": "https://t.me/garadmulticinema/533",
-   "posted_at": "2026-12-24T14:00:12+00:00"
+   "post_url": "https://t.me/Century_Cinema/2393",
+   "posted_at": "2026-12-25T18:42:28+00:00"
   },
-  "title": "AVENGERS: DOOMSDAY",
+  "title": "AVENGERS:DOOMSDAY",
   "tmdb": {
    "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "certification": "PG-13",
@@ -390,7 +390,7 @@
  },
  "clubkid": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/clubkid.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -494,7 +494,7 @@
  },
  "dunepartone": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/dunepartone.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -508,7 +508,7 @@
  },
  "duneparttwo": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/duneparttwo.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -669,6 +669,16 @@
    "status": "skipped_amharic"
   }
  },
+ "gushin": {
+  "first_seen": "2026-12-25T17:16:53+00:00",
+  "last_seen": "2026-12-25T17:16:53+00:00",
+  "thumbnail": {
+   "image": "films/gushin.jpg",
+   "post_url": "https://t.me/alem_cinema/2390",
+   "posted_at": "2026-12-25T17:16:53+00:00"
+  },
+  "title": "Gushin"
+ },
  "gushnya": {
   "first_seen": "2026-12-13T19:46:00+00:00",
   "last_seen": "2026-12-16T11:36:47+03:00",
@@ -816,13 +826,13 @@
  },
  "jumanjiopenworld": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/jumanjiopenworld.jpg",
-   "post_url": "https://t.me/GastCinema/4991",
-   "posted_at": "2026-12-23T18:08:06+00:00"
+   "post_url": "https://t.me/Century_Cinema/2393",
+   "posted_at": "2026-12-25T18:42:28+00:00"
   },
-  "title": "Jumanji Open World",
+  "title": "JUMANJI OPEN WORLD",
   "tmdb": {
    "backdrop_path": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
    "certification": "PG-13",
@@ -1015,8 +1025,8 @@
   "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/mayeye.jpg",
-   "post_url": "https://t.me/alem_cinema/2377",
-   "posted_at": "2026-12-10T17:21:02+00:00"
+   "post_url": "https://t.me/alem_cinema/2390",
+   "posted_at": "2026-12-25T17:16:53+00:00"
   },
   "title": "Mayeye",
   "tmdb": {
@@ -1077,7 +1087,7 @@
  },
  "raygunn": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/raygunn.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -1221,11 +1231,11 @@
  },
  "theangrybirdsmovie3": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/theangrybirdsmovie3.jpg",
-   "post_url": "https://t.me/GastCinema/4991",
-   "posted_at": "2026-12-23T18:08:06+00:00"
+   "post_url": "https://t.me/Century_Cinema/2393",
+   "posted_at": "2026-12-25T18:42:28+00:00"
   },
   "title": "THE ANGRY BIRDS MOVIE 3",
   "tmdb": {
@@ -1543,7 +1553,7 @@
  },
  "wildwood": {
   "first_seen": "2026-12-09T19:43:12+00:00",
-  "last_seen": "2026-12-25T16:52:05+03:00",
+  "last_seen": "2026-12-26T01:58:11+03:00",
   "thumbnail": {
    "image": "films/wildwood.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -1582,6 +1592,16 @@
   "tmdb": {
    "status": "skipped_amharic"
   }
+ },
+ "yekifiletarik": {
+  "first_seen": "2026-12-25T17:16:53+00:00",
+  "last_seen": "2026-12-25T17:16:53+00:00",
+  "thumbnail": {
+   "image": "films/yekifiletarik.jpg",
+   "post_url": "https://t.me/alem_cinema/2390",
+   "posted_at": "2026-12-25T17:16:53+00:00"
+  },
+  "title": "Yekifile Tarik"
  },
  "youcanseeeverything": {
   "first_seen": "2026-12-24T19:56:23+00:00",

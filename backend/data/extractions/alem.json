@@ -1,6 +1,6 @@
 {
  "cinema_id": "alem",
- "last_checked": "2026-12-25T16:52:05+03:00",
+ "last_checked": "2026-12-26T01:58:11+03:00",
  "last_error": null,
  "posters": {
   "2361-0": {
@@ -3024,6 +3024,359 @@
       "hour": 12,
       "language": null,
       "minute": 0,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "sunday",
+      "year": null
+     },
+     "reason": "missing date"
+    }
+   ],
+   "showtimes": [],
+   "status": "unreadable"
+  },
+  "2390-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-26T02:00:12+03:00",
+   "image": "posters/alem/2390-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": null,
+   "post_id": 2390,
+   "post_url": "https://t.me/alem_cinema/2390",
+   "posted_at": "2026-12-25T17:16:53+00:00",
+   "processed_at": "2026-12-26T02:00:12+03:00",
+   "rejected": [
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 8,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "saturday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 10,
+      "language": null,
+      "minute": 10,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "saturday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 11,
+      "language": null,
+      "minute": 10,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "saturday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 12,
+      "language": null,
+      "minute": 20,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "saturday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 1,
+      "language": null,
+      "minute": 10,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "saturday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 2,
+      "language": null,
+      "minute": 20,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "saturday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 8,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "sunday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 10,
+      "language": null,
+      "minute": 10,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "sunday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 11,
+      "language": null,
+      "minute": 10,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "sunday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 1,
+      "language": null,
+      "minute": 10,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "sunday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "የክፍሌ ታሪክ",
+      "film_title_latin": "Yekifile Tarik",
+      "format": null,
+      "hall": null,
+      "hour": 2,
+      "language": null,
+      "minute": 20,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "sunday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "ማየዬ",
+      "film_title_latin": "Mayeye",
+      "format": null,
+      "hall": null,
+      "hour": 7,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "saturday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "ማየዬ",
+      "film_title_latin": "Mayeye",
+      "format": null,
+      "hall": null,
+      "hour": 9,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "saturday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "ማየዬ",
+      "film_title_latin": "Mayeye",
+      "format": null,
+      "hall": null,
+      "hour": 7,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "sunday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "ማየዬ",
+      "film_title_latin": "Mayeye",
+      "format": null,
+      "hall": null,
+      "hour": 9,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "unknown",
+      "price_birr": null,
+      "time_clock": "ethiopian",
+      "weekday": "sunday",
+      "year": null
+     },
+     "reason": "missing date"
+    },
+    {
+     "raw": {
+      "confidence": 0.95,
+      "date_calendar": "unknown",
+      "day": null,
+      "film_title": "ጉሽን",
+      "film_title_latin": "Gushin",
+      "format": null,
+      "hall": null,
+      "hour": 12,
+      "language": null,
+      "minute": 20,
       "month": null,
       "period": "unknown",
       "price_birr": null,
