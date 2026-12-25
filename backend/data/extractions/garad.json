@@ -1,24 +1,8 @@
 {
  "cinema_id": "garad",
- "last_checked": "2026-12-25T09:05:15+03:00",
+ "last_checked": "2026-12-25T16:52:05+03:00",
  "last_error": null,
  "posters": {
-  "481-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-26T00:44:36+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-latest",
-   "notes": "Promotional poster for the film 'Hexed'; does not list screening times.",
-   "post_id": 481,
-   "post_url": "https://t.me/garadmulticinema/481",
-   "posted_at": "2026-11-25T13:03:34+00:00",
-   "processed_at": "2026-11-26T00:44:36+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "482-0": {
    "attempts": 1,
    "error": null,

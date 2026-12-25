@@ -40,7 +40,7 @@
  },
  "addisvideoartfestival": {
   "first_seen": "2026-12-24T16:56:47+03:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/addisvideoartfestival.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -89,7 +89,7 @@
  },
  "allofasudden": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/allofasudden.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -129,7 +129,7 @@
  },
  "apocalypseznewworld": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/apocalypseznewworld.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -198,7 +198,7 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
    "post_url": "https://t.me/garadmulticinema/533",
@@ -390,7 +390,7 @@
  },
  "clubkid": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/clubkid.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -494,7 +494,7 @@
  },
  "dunepartone": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/dunepartone.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -508,7 +508,7 @@
  },
  "duneparttwo": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/duneparttwo.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -648,8 +648,8 @@
   "last_seen": "2026-12-13T07:30:30+03:00",
   "thumbnail": {
    "image": "films/gushen.jpg",
-   "post_url": "https://t.me/alem_cinema/2377",
-   "posted_at": "2026-12-10T17:21:02+00:00"
+   "post_url": "https://t.me/alem_cinema/2389",
+   "posted_at": "2026-12-25T12:06:56+00:00"
   },
   "title": "Gushen",
   "tmdb": {
@@ -719,34 +719,6 @@
   "title": "Guzon",
   "tmdb": {
    "status": "skipped_amharic"
-  }
- },
- "heartofthebeast": {
-  "first_seen": "2026-10-04T18:38:47+00:00",
-  "last_seen": "2026-11-25T11:39:08+03:00",
-  "thumbnail": {
-   "image": "films/heartofthebeast.jpg",
-   "post_url": "https://t.me/chewatacinema/97",
-   "posted_at": "2026-12-03T20:06:09+00:00"
-  },
-  "title": "Heart of the Beast",
-  "tmdb": {
-   "backdrop_path": "/bicMU6xVD5deVyKP2azpyx7xkmH.jpg",
-   "certification": "PG-13",
-   "checked_at": "2026-10-06T09:24:23+03:00",
-   "genres": [
-    "Adventure",
-    "Thriller"
-   ],
-   "id": 1263337,
-   "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
-   "poster_path": "/1ApfSA8JTqeha3GTFEY8syV4auq.jpg",
-   "rating": 7.5,
-   "release_date": "2026-09-19",
-   "runtime": 101,
-   "status": "matched",
-   "title": "Heart of the Beast",
-   "trailer_youtube_key": "JFQcDFhNh4o"
   }
  },
  "hexed": {
@@ -844,7 +816,7 @@
  },
  "jumanjiopenworld": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/jumanjiopenworld.jpg",
    "post_url": "https://t.me/GastCinema/4991",
@@ -1105,7 +1077,7 @@
  },
  "raygunn": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/raygunn.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -1219,37 +1191,6 @@
    "status": "none"
   }
  },
- "steps": {
-  "first_seen": "2026-11-22T18:37:22+00:00",
-  "last_seen": "2026-11-25T11:39:08+03:00",
-  "thumbnail": {
-   "image": "films/steps.jpg",
-   "post_url": "https://t.me/GastCinema/4908",
-   "posted_at": "2026-11-22T18:37:22+00:00"
-  },
-  "title": "STEPS",
-  "tmdb": {
-   "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-   "certification": "PG",
-   "checked_at": "2026-11-22T22:43:16+03:00",
-   "genres": [
-    "Animation",
-    "Family",
-    "Comedy",
-    "Adventure",
-    "Fantasy"
-   ],
-   "id": 1595124,
-   "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
-   "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-   "rating": 6.8,
-   "release_date": "2026-11-20",
-   "runtime": 107,
-   "status": "matched",
-   "title": "Steps",
-   "trailer_youtube_key": "tNV4i3BqUGY"
-  }
- },
  "streetfighter": {
   "first_seen": "2026-10-14T18:27:00+00:00",
   "last_seen": "2026-12-11T18:11:01+03:00",
@@ -1280,7 +1221,7 @@
  },
  "theangrybirdsmovie3": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/theangrybirdsmovie3.jpg",
    "post_url": "https://t.me/GastCinema/4991",
@@ -1602,7 +1543,7 @@
  },
  "wildwood": {
   "first_seen": "2026-12-09T19:43:12+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/wildwood.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -1644,7 +1585,7 @@
  },
  "youcanseeeverything": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-25T09:05:15+03:00",
+  "last_seen": "2026-12-25T16:52:05+03:00",
   "thumbnail": {
    "image": "films/youcanseeeverything.jpg",
    "post_url": "https://t.me/chewatacinema/111",
