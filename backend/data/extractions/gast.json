@@ -1,24 +1,8 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-12-26T08:56:54+03:00",
+ "last_checked": "2026-12-26T16:09:51+03:00",
  "last_error": null,
  "posters": {
-  "4913-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-26T11:23:39+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "This is a promotional poster for Avengers: Doomsday, not a showtime schedule.",
-   "post_id": 4913,
-   "post_url": "https://t.me/GastCinema/4913",
-   "posted_at": "2026-11-26T07:35:18+00:00",
-   "processed_at": "2026-11-26T11:23:39+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "4915-0": {
    "attempts": 1,
    "error": null,
