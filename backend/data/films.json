@@ -1,17 +1,4 @@
 {
- "abalewchelema": {
-  "first_seen": "2026-10-30T16:33:56+00:00",
-  "last_seen": "2026-11-27T11:38:14+03:00",
-  "thumbnail": {
-   "image": "films/abalewchelema.jpg",
-   "post_url": "https://t.me/alem_cinema/2361",
-   "posted_at": "2026-11-26T16:40:52+00:00"
-  },
-  "title": "Abalew Chelema",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "abor": {
   "first_seen": "2026-12-13T19:46:00+00:00",
   "last_seen": "2026-12-17T16:10:12+03:00",
@@ -40,7 +27,7 @@
  },
  "addisvideoartfestival": {
   "first_seen": "2026-12-24T16:56:47+03:00",
-  "last_seen": "2026-12-27T08:49:26+03:00",
+  "last_seen": "2026-12-27T16:22:37+03:00",
   "thumbnail": {
    "image": "films/addisvideoartfestival.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -172,7 +159,7 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-27T08:49:26+03:00",
+  "last_seen": "2026-12-27T16:22:37+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
    "post_url": "https://t.me/garadmulticinema/535",
@@ -800,7 +787,7 @@
  },
  "jumanjiopenworld": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-27T08:49:26+03:00",
+  "last_seen": "2026-12-27T16:22:37+03:00",
   "thumbnail": {
    "image": "films/jumanjiopenworld.jpg",
    "post_url": "https://t.me/garadmulticinema/535",
@@ -940,20 +927,6 @@
    "status": "none"
   }
  },
- "mancityvsarsenal": {
-  "first_seen": "2026-11-26T16:07:01+00:00",
-  "last_seen": "2026-11-27T11:38:14+03:00",
-  "thumbnail": {
-   "image": "films/mancityvsarsenal.jpg",
-   "post_url": "https://t.me/chewatacinema/92",
-   "posted_at": "2026-11-26T16:07:01+00:00"
-  },
-  "title": "Man City vs Arsenal",
-  "tmdb": {
-   "checked_at": "2026-11-27T11:38:14+03:00",
-   "status": "none"
-  }
- },
  "manunitedvsarsenal": {
   "first_seen": "2026-12-16T22:32:01+00:00",
   "last_seen": "2026-12-19T08:16:23+03:00",
@@ -1048,7 +1021,7 @@
  },
  "raygunn": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-27T08:49:26+03:00",
+  "last_seen": "2026-12-27T16:22:37+03:00",
   "thumbnail": {
    "image": "films/raygunn.jpg",
    "post_url": "https://t.me/chewatacinema/111",
@@ -1192,7 +1165,7 @@
  },
  "theangrybirdsmovie3": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-27T08:49:26+03:00",
+  "last_seen": "2026-12-27T16:22:37+03:00",
   "thumbnail": {
    "image": "films/theangrybirdsmovie3.jpg",
    "post_url": "https://t.me/Century_Cinema/2393",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:49:26+03:00",
+ "generated_at": "2026-12-27T16:22:37+03:00",
  "timezone": "Africa/Addis_Ababa",
  "cinemas": [
   {
@@ -7,7 +7,7 @@
    "name": "Alem Cinema",
    "channel_url": "https://t.me/alem_cinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Alem+Cinema%2C+Addis+Ababa",
-   "last_checked": "2026-12-27T08:49:26+03:00",
+   "last_checked": "2026-12-27T16:22:37+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-20T17:14:13+00:00",
    "latest_poster": {
@@ -23,7 +23,7 @@
    "name": "Century Cinema",
    "channel_url": "https://t.me/Century_Cinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Century+Cinema%2C+Century+Mall%2C+Addis+Ababa",
-   "last_checked": "2026-12-27T08:49:26+03:00",
+   "last_checked": "2026-12-27T16:22:37+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-25T18:42:28+00:00",
    "latest_poster": {
@@ -131,7 +131,7 @@
    "name": "GAST Cinema",
    "channel_url": "https://t.me/GastCinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=GAST+Cinema%2C+Addis+Ababa",
-   "last_checked": "2026-12-27T08:49:26+03:00",
+   "last_checked": "2026-12-27T16:22:37+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-25T18:40:51+00:00",
    "latest_poster": {
@@ -434,7 +434,7 @@
    "name": "Laphto Chewata Cinema",
    "channel_url": "https://t.me/chewatacinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Laphto+Mall%2C+Addis+Ababa",
-   "last_checked": "2026-12-27T08:49:26+03:00",
+   "last_checked": "2026-12-27T16:22:37+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-24T19:56:23+00:00",
    "latest_poster": {
@@ -477,7 +477,7 @@
    "name": "Garad Multi Cinema",
    "channel_url": "https://t.me/garadmulticinema",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Garad+Multi+Cinema%2C+Addis+Ababa",
-   "last_checked": "2026-12-27T08:49:26+03:00",
+   "last_checked": "2026-12-27T16:22:37+03:00",
    "last_error": null,
    "latest_schedule_posted_at": "2026-12-26T19:31:35+00:00",
    "latest_poster": {
