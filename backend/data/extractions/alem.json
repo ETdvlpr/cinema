@@ -1,24 +1,8 @@
 {
  "cinema_id": "alem",
- "last_checked": "2026-12-28T09:41:39+03:00",
+ "last_checked": "2026-12-29T01:31:03+03:00",
  "last_error": null,
  "posters": {
-  "2363-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-11-29T23:43:28+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "This image is a promotional poster for a theatrical play titled 'ጉሽን' (Gushin) rather than a cinema schedule, as it does not list any dates, times, or screenings.",
-   "post_id": 2363,
-   "post_url": "https://t.me/alem_cinema/2363",
-   "posted_at": "2026-11-28T15:30:51+00:00",
-   "processed_at": "2026-11-29T23:43:28+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "2364-0": {
    "attempts": 1,
    "error": null,
