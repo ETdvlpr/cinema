@@ -1,40 +1,8 @@
 {
  "cinema_id": "gast",
- "last_checked": "2026-12-30T09:34:18+03:00",
+ "last_checked": "2026-12-30T22:35:42+03:00",
  "last_error": null,
  "posters": {
-  "4923-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-12-01T05:11:37+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "The image is a promotional poster for Avengers: Doomsday and does not contain a screening schedule.",
-   "post_id": 4923,
-   "post_url": "https://t.me/GastCinema/4923",
-   "posted_at": "2026-11-30T10:07:09+00:00",
-   "processed_at": "2026-12-01T05:11:37+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
-  "4924-0": {
-   "attempts": 1,
-   "error": null,
-   "first_attempt_at": "2026-12-01T05:11:16+03:00",
-   "image": null,
-   "index": 0,
-   "model": "gemini-flash-lite-latest",
-   "notes": "The image is a promotional fan-made poster for Avengers: Doomsday, not a cinema schedule.",
-   "post_id": 4924,
-   "post_url": "https://t.me/GastCinema/4924",
-   "posted_at": "2026-11-30T10:56:14+00:00",
-   "processed_at": "2026-12-01T05:11:16+03:00",
-   "rejected": [],
-   "showtimes": [],
-   "status": "not_schedule"
-  },
   "4925-0": {
    "attempts": 1,
    "error": null,
@@ -8160,6 +8128,443 @@
     }
    ],
    "status": "ok"
+  },
+  "4999-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2026-12-30T22:37:54+03:00",
+   "image": "posters/gast/4999-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-lite-latest",
+   "notes": null,
+   "post_id": 4999,
+   "post_url": "https://t.me/GastCinema/4999",
+   "posted_at": "2026-12-30T18:23:12+00:00",
+   "processed_at": "2026-12-30T22:37:54+03:00",
+   "rejected": [
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "AVENGERS: DOOMSDAY",
+      "film_title_latin": "Avengers: Doomsday",
+      "format": "2D",
+      "hall": "CINEMA 2",
+      "hour": 12,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "AVENGERS: DOOMSDAY",
+      "film_title_latin": "Avengers: Doomsday",
+      "format": "2D",
+      "hall": "CINEMA 2",
+      "hour": 3,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "AVENGERS: DOOMSDAY",
+      "film_title_latin": "Avengers: Doomsday",
+      "format": "2D",
+      "hall": "CINEMA 2",
+      "hour": 6,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "AVENGERS: DOOMSDAY",
+      "film_title_latin": "Avengers: Doomsday",
+      "format": "2D",
+      "hall": "CINEMA 2",
+      "hour": 9,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "AVENGERS: DOOMSDAY",
+      "film_title_latin": "Avengers: Doomsday",
+      "format": "2D",
+      "hall": "GOLD 3",
+      "hour": 1,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "AVENGERS: DOOMSDAY",
+      "film_title_latin": "Avengers: Doomsday",
+      "format": "2D",
+      "hall": "GOLD 3",
+      "hour": 4,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "AVENGERS: DOOMSDAY",
+      "film_title_latin": "Avengers: Doomsday",
+      "format": "2D",
+      "hall": "GOLD 3",
+      "hour": 7,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "AVENGERS: DOOMSDAY",
+      "film_title_latin": "Avengers: Doomsday",
+      "format": "2D",
+      "hall": "GOLD 3",
+      "hour": 9,
+      "language": null,
+      "minute": 30,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "JUMANJI OPEN WORLD",
+      "film_title_latin": "Jumanji Open World",
+      "format": "2D",
+      "hall": "CINEMA 1",
+      "hour": 4,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "JUMANJI OPEN WORLD",
+      "film_title_latin": "Jumanji Open World",
+      "format": "2D",
+      "hall": "GOLD 2",
+      "hour": 12,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "JUMANJI OPEN WORLD",
+      "film_title_latin": "Jumanji Open World",
+      "format": "2D",
+      "hall": "GOLD 2",
+      "hour": 2,
+      "language": null,
+      "minute": 15,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "JUMANJI OPEN WORLD",
+      "film_title_latin": "Jumanji Open World",
+      "format": "2D",
+      "hall": "GOLD 2",
+      "hour": 7,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "JUMANJI OPEN WORLD",
+      "film_title_latin": "Jumanji Open World",
+      "format": "2D",
+      "hall": "GOLD 2",
+      "hour": 9,
+      "language": null,
+      "minute": 15,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "THE ANGRY BIRDS MOVIE 3",
+      "film_title_latin": "The Angry Birds Movie 3",
+      "format": "2D",
+      "hall": "CINEMA 1",
+      "hour": 2,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "THE ANGRY BIRDS MOVIE 3",
+      "film_title_latin": "The Angry Birds Movie 3",
+      "format": "2D",
+      "hall": "GOLD 2",
+      "hour": 5,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "YEKIFILE TARIK",
+      "film_title_latin": "Yekifile Tarik",
+      "format": "2D",
+      "hall": "CINEMA 1",
+      "hour": 6,
+      "language": null,
+      "minute": 15,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "YEKIFILE TARIK",
+      "film_title_latin": "Yekifile Tarik",
+      "format": "2D",
+      "hall": "GOLD 4",
+      "hour": 12,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "YEKIFILE TARIK",
+      "film_title_latin": "Yekifile Tarik",
+      "format": "2D",
+      "hall": "GOLD 4",
+      "hour": 2,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "YEKIFILE TARIK",
+      "film_title_latin": "Yekifile Tarik",
+      "format": "2D",
+      "hall": "GOLD 4",
+      "hour": 4,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    },
+    {
+     "raw": {
+      "confidence": 1.0,
+      "date_calendar": "gregorian",
+      "day": null,
+      "film_title": "THE HUNGER GAMES: Sunrise on the Reaping",
+      "film_title_latin": "The Hunger Games: Sunrise on the Reaping",
+      "format": "2D",
+      "hall": "GOLD 4",
+      "hour": 6,
+      "language": null,
+      "minute": 0,
+      "month": null,
+      "period": "pm",
+      "price_birr": null,
+      "time_clock": "western",
+      "weekday": null,
+      "year": 2026
+     },
+     "reason": "date range invalid or outside plausible window"
+    }
+   ],
+   "showtimes": [],
+   "status": "unreadable"
   }
  }
 }

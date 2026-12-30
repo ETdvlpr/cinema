@@ -100,7 +100,7 @@
  },
  "apocalypseznewworld": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/apocalypseznewworld.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -155,11 +155,11 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
-   "post_url": "https://t.me/garadmulticinema/537",
-   "posted_at": "2026-12-28T11:18:48+00:00"
+   "post_url": "https://t.me/Century_Cinema/2396",
+   "posted_at": "2026-12-30T19:10:55+00:00"
   },
   "title": "AVENGERS: DOOMSDAY",
   "tmdb": {
@@ -347,7 +347,7 @@
  },
  "clubkid": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/clubkid.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -372,6 +372,36 @@
    "title": "Club Kid",
    "trailer_youtube_key": "guKEdb_iRXw"
   }
+ },
+ "comingsoonposter1": {
+  "first_seen": "2026-12-30T18:23:12+00:00",
+  "last_seen": "2026-12-30T18:23:12+00:00",
+  "thumbnail": {
+   "image": "films/comingsoonposter1.jpg",
+   "post_url": "https://t.me/GastCinema/4999",
+   "posted_at": "2026-12-30T18:23:12+00:00"
+  },
+  "title": "Coming Soon Poster 1"
+ },
+ "comingsoonposter2": {
+  "first_seen": "2026-12-30T18:23:12+00:00",
+  "last_seen": "2026-12-30T18:23:12+00:00",
+  "thumbnail": {
+   "image": "films/comingsoonposter2.jpg",
+   "post_url": "https://t.me/GastCinema/4999",
+   "posted_at": "2026-12-30T18:23:12+00:00"
+  },
+  "title": "Coming Soon Poster 2"
+ },
+ "comingsoonposter3": {
+  "first_seen": "2026-12-30T18:23:12+00:00",
+  "last_seen": "2026-12-30T18:23:12+00:00",
+  "thumbnail": {
+   "image": "films/comingsoonposter3.jpg",
+   "post_url": "https://t.me/GastCinema/4999",
+   "posted_at": "2026-12-30T18:23:12+00:00"
+  },
+  "title": "Coming Soon Poster 3"
  },
  "deadpool2": {
   "first_seen": "2026-12-13T20:41:43+00:00",
@@ -403,7 +433,7 @@
  },
  "deadpoolwolverine": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/deadpoolwolverine.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -577,6 +607,34 @@
    "trailer_youtube_key": "a8RHqN93qfo"
   }
  },
+ "ghostsoldier": {
+  "first_seen": "2026-12-30T19:10:55+00:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
+  "thumbnail": {
+   "image": "films/ghostsoldier.jpg",
+   "post_url": "https://t.me/Century_Cinema/2396",
+   "posted_at": "2026-12-30T19:10:55+00:00"
+  },
+  "title": "Ghost Soldier",
+  "tmdb": {
+   "backdrop_path": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "certification": "PG-13",
+   "checked_at": "2026-12-30T22:35:42+03:00",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "id": 1562642,
+   "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+   "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+   "rating": 7.6,
+   "release_date": "2026-11-04",
+   "runtime": 90,
+   "status": "matched",
+   "title": "Ghost Soldier",
+   "trailer_youtube_key": "l0pTZqZWs-c"
+  }
+ },
  "gushegn": {
   "first_seen": "2026-12-06T18:32:20+00:00",
   "last_seen": "2026-12-20T15:22:30+03:00",
@@ -698,7 +756,7 @@
  },
  "howtorobabank": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/howtorobabank.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -760,13 +818,13 @@
  },
  "jumanjiopenworld": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/jumanjiopenworld.jpg",
-   "post_url": "https://t.me/garadmulticinema/537",
-   "posted_at": "2026-12-28T11:18:48+00:00"
+   "post_url": "https://t.me/Century_Cinema/2396",
+   "posted_at": "2026-12-30T19:10:55+00:00"
   },
-  "title": "Jumanji Open World",
+  "title": "JUMANJI : OPEN WORLD",
   "tmdb": {
    "backdrop_path": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
    "certification": "PG-13",
@@ -829,7 +887,7 @@
  },
  "laroro": {
   "first_seen": "2026-12-27T16:17:09+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/laroro.jpg",
    "post_url": "https://t.me/alem_cinema/2392",
@@ -870,7 +928,7 @@
  },
  "maiya": {
   "first_seen": "2026-12-27T16:17:09+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/maiya.jpg",
    "post_url": "https://t.me/alem_cinema/2392",
@@ -988,7 +1046,7 @@
  },
  "raygunn": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/raygunn.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -1132,11 +1190,11 @@
  },
  "theangrybirdsmovie3": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/theangrybirdsmovie3.jpg",
-   "post_url": "https://t.me/GastCinema/4997",
-   "posted_at": "2026-12-27T21:53:38+00:00"
+   "post_url": "https://t.me/Century_Cinema/2396",
+   "posted_at": "2026-12-30T19:10:55+00:00"
   },
   "title": "THE ANGRY BIRDS MOVIE 3",
   "tmdb": {
@@ -1201,7 +1259,7 @@
  },
  "thefantasticfourfirststeps": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/thefantasticfourfirststeps.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -1211,6 +1269,35 @@
   "tmdb": {
    "checked_at": "2026-12-28T09:41:39+03:00",
    "status": "none"
+  }
+ },
+ "thehungergamessunriseonthereaping": {
+  "first_seen": "2026-12-30T19:10:55+00:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
+  "thumbnail": {
+   "image": "films/thehungergamessunriseonthereaping.jpg",
+   "post_url": "https://t.me/Century_Cinema/2396",
+   "posted_at": "2026-12-30T19:10:55+00:00"
+  },
+  "title": "THE HUNGER GAMES : SUNRISE ON THE REAPING",
+  "tmdb": {
+   "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+   "certification": "PG-13",
+   "checked_at": "2026-12-30T22:35:42+03:00",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ],
+   "id": 1300968,
+   "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+   "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "rating": 7.6,
+   "release_date": "2026-11-18",
+   "runtime": 159,
+   "status": "matched",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "trailer_youtube_key": "fS35YSjopjE"
   }
  },
  "themanwiththebag": {
@@ -1302,7 +1389,7 @@
  },
  "thunderbolts": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/thunderbolts.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -1413,7 +1500,7 @@
  },
  "wildwood": {
   "first_seen": "2026-12-09T19:43:12+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/wildwood.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -1442,11 +1529,11 @@
  },
  "yekifiletarik": {
   "first_seen": "2026-12-25T17:16:53+00:00",
-  "last_seen": "2026-12-30T09:34:18+03:00",
+  "last_seen": "2026-12-30T22:35:42+03:00",
   "thumbnail": {
    "image": "films/yekifiletarik.jpg",
-   "post_url": "https://t.me/GastCinema/4997",
-   "posted_at": "2026-12-27T21:53:38+00:00"
+   "post_url": "https://t.me/GastCinema/4999",
+   "posted_at": "2026-12-30T18:23:12+00:00"
   },
   "title": "Yekifile Tarik",
   "tmdb": {
