@@ -127,19 +127,6 @@
    "trailer_youtube_key": "ZOSw6sx43fA"
   }
  },
- "arso": {
-  "first_seen": "2026-11-29T19:08:48+00:00",
-  "last_seen": "2026-12-01T05:11:14+03:00",
-  "thumbnail": {
-   "image": "films/arso.jpg",
-   "post_url": "https://t.me/alem_cinema/2365",
-   "posted_at": "2026-11-29T19:08:48+00:00"
-  },
-  "title": "Arso",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "asfanshom": {
   "first_seen": "2026-12-01T13:04:28+00:00",
   "last_seen": "2026-12-03T10:27:43+03:00",
@@ -155,13 +142,13 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
    "posted_at": "2026-12-30T19:10:55+00:00"
   },
-  "title": "AVENGERS: DOOMSDAY",
+  "title": "Avengers: Doomsday",
   "tmdb": {
    "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "certification": "PG-13",
@@ -208,19 +195,6 @@
   "tmdb": {
    "checked_at": "2026-12-21T08:44:08+03:00",
    "status": "none"
-  }
- },
- "balochenamanboch": {
-  "first_seen": "2026-11-29T19:08:48+00:00",
-  "last_seen": "2026-12-01T05:11:14+03:00",
-  "thumbnail": {
-   "image": "films/balochenamanboch.jpg",
-   "post_url": "https://t.me/alem_cinema/2365",
-   "posted_at": "2026-11-29T19:08:48+00:00"
-  },
-  "title": "Baloch ena Manboch",
-  "tmdb": {
-   "status": "skipped_amharic"
   }
  },
  "balochinamistoch": {
@@ -347,7 +321,7 @@
  },
  "clubkid": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/clubkid.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -433,7 +407,7 @@
  },
  "deadpoolwolverine": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/deadpoolwolverine.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -609,7 +583,7 @@
  },
  "ghostsoldier": {
   "first_seen": "2026-12-30T19:10:55+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/ghostsoldier.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
@@ -657,19 +631,6 @@
    "posted_at": "2026-12-25T12:06:56+00:00"
   },
   "title": "Gushen",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
- "gushign": {
-  "first_seen": "2026-11-29T19:08:48+00:00",
-  "last_seen": "2026-12-01T05:11:14+03:00",
-  "thumbnail": {
-   "image": "films/gushign.jpg",
-   "post_url": "https://t.me/alem_cinema/2392",
-   "posted_at": "2026-12-27T16:17:09+00:00"
-  },
-  "title": "Gushign",
   "tmdb": {
    "status": "skipped_amharic"
   }
@@ -756,7 +717,7 @@
  },
  "howtorobabank": {
   "first_seen": "2026-11-11T19:39:50+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/howtorobabank.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -793,19 +754,6 @@
   },
   "title": "Ice Age: Boiling Point"
  },
- "ilfitnyam": {
-  "first_seen": "2026-11-29T19:08:48+00:00",
-  "last_seen": "2026-12-01T05:11:14+03:00",
-  "thumbnail": {
-   "image": "films/ilfitnyam.jpg",
-   "post_url": "https://t.me/alem_cinema/2365",
-   "posted_at": "2026-11-29T19:08:48+00:00"
-  },
-  "title": "Ilfitnyam",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "jumanji": {
   "first_seen": "2026-12-06T14:00:26+00:00",
   "last_seen": "2026-12-06T14:00:26+00:00",
@@ -818,7 +766,7 @@
  },
  "jumanjiopenworld": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/jumanjiopenworld.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
@@ -928,7 +876,7 @@
  },
  "maiya": {
   "first_seen": "2026-12-27T16:17:09+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/maiya.jpg",
    "post_url": "https://t.me/alem_cinema/2392",
@@ -1190,13 +1138,13 @@
  },
  "theangrybirdsmovie3": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/theangrybirdsmovie3.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
    "posted_at": "2026-12-30T19:10:55+00:00"
   },
-  "title": "THE ANGRY BIRDS MOVIE 3",
+  "title": "The Angry Birds Movie 3",
   "tmdb": {
    "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
    "certification": "PG",
@@ -1273,7 +1221,7 @@
  },
  "thehungergamessunriseonthereaping": {
   "first_seen": "2026-12-30T19:10:55+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/thehungergamessunriseonthereaping.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
@@ -1389,7 +1337,7 @@
  },
  "thunderbolts": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/thunderbolts.jpg",
    "post_url": "https://t.me/chewatacinema/114",
@@ -1500,7 +1448,7 @@
  },
  "wildwood": {
   "first_seen": "2026-12-09T19:43:12+00:00",
-  "last_seen": "2026-12-30T22:35:42+03:00",
+  "last_seen": "2026-12-31T09:27:14+03:00",
   "thumbnail": {
    "image": "films/wildwood.jpg",
    "post_url": "https://t.me/chewatacinema/114",
