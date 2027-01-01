@@ -14,7 +14,7 @@
  },
  "aboy": {
   "first_seen": "2026-12-31T18:19:52+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/aboy.jpg",
    "post_url": "https://t.me/alem_cinema/2394",
@@ -40,15 +40,15 @@
  },
  "addisvideoartfestival": {
   "first_seen": "2026-12-24T16:56:47+03:00",
-  "last_seen": "2026-12-27T16:22:37+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/addisvideoartfestival.jpg",
-   "post_url": "https://t.me/chewatacinema/111",
-   "posted_at": "2026-12-24T19:56:23+00:00"
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00"
   },
-  "title": "ADDIS VIDEO ART FESTIVAL",
+  "title": "Addis Video Art Festival",
   "tmdb": {
-   "checked_at": "2026-12-24T16:56:47+03:00",
+   "checked_at": "2027-01-01T09:59:02+03:00",
    "status": "none"
   }
  },
@@ -155,7 +155,7 @@
  },
  "avengersdoomsday": {
   "first_seen": "2026-11-16T05:04:35+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/avengersdoomsday.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
@@ -334,11 +334,11 @@
  },
  "clubkid": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/clubkid.jpg",
-   "post_url": "https://t.me/chewatacinema/114",
-   "posted_at": "2026-12-27T16:53:10+00:00"
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00"
   },
   "title": "Club Kid",
   "tmdb": {
@@ -458,29 +458,29 @@
  },
  "dunepartone": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-28T09:41:39+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/dunepartone.jpg",
-   "post_url": "https://t.me/chewatacinema/114",
-   "posted_at": "2026-12-27T16:53:10+00:00"
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00"
   },
   "title": "Dune: Part One",
   "tmdb": {
-   "checked_at": "2026-12-25T01:58:06+03:00",
+   "checked_at": "2027-01-01T09:59:02+03:00",
    "status": "none"
   }
  },
  "duneparttwo": {
   "first_seen": "2026-12-24T19:56:23+00:00",
-  "last_seen": "2026-12-28T09:41:39+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/duneparttwo.jpg",
-   "post_url": "https://t.me/chewatacinema/114",
-   "posted_at": "2026-12-27T16:53:10+00:00"
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00"
   },
   "title": "Dune: Part Two",
   "tmdb": {
-   "checked_at": "2026-12-25T01:58:06+03:00",
+   "checked_at": "2027-01-01T09:59:02+03:00",
    "status": "none"
   }
  },
@@ -510,6 +510,20 @@
    "status": "matched",
    "title": "Ebenezer",
    "trailer_youtube_key": "A7lyvgnDuDE"
+  }
+ },
+ "ebenezerachristmascarol": {
+  "first_seen": "2026-12-31T20:27:26+00:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
+  "thumbnail": {
+   "image": "films/ebenezerachristmascarol.jpg",
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00"
+  },
+  "title": "Ebenezer: A Christmas Carol",
+  "tmdb": {
+   "checked_at": "2027-01-01T09:59:02+03:00",
+   "status": "none"
   }
  },
  "eburawchese": {
@@ -596,7 +610,7 @@
  },
  "ghostsoldier": {
   "first_seen": "2026-12-30T19:10:55+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/ghostsoldier.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
@@ -624,7 +638,7 @@
  },
  "gush": {
   "first_seen": "2026-12-31T18:19:52+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/gush.jpg",
    "post_url": "https://t.me/alem_cinema/2394",
@@ -697,22 +711,9 @@
    "status": "skipped_amharic"
   }
  },
- "guzen": {
-  "first_seen": "2026-12-01T13:04:28+00:00",
-  "last_seen": "2026-12-02T05:37:54+03:00",
-  "thumbnail": {
-   "image": "films/guzen.jpg",
-   "post_url": "https://t.me/alem_cinema/2369",
-   "posted_at": "2026-12-01T13:04:28+00:00"
-  },
-  "title": "Guzen",
-  "tmdb": {
-   "status": "skipped_amharic"
-  }
- },
  "hakime": {
   "first_seen": "2026-12-31T18:19:52+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/hakime.jpg",
    "post_url": "https://t.me/alem_cinema/2394",
@@ -805,7 +806,7 @@
  },
  "jumanjiopenworld": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/jumanjiopenworld.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
@@ -978,7 +979,7 @@
  },
  "mayaye": {
   "first_seen": "2026-12-12T15:00:53+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/mayaye.jpg",
    "post_url": "https://t.me/alem_cinema/2394",
@@ -1177,7 +1178,7 @@
  },
  "theangrybirdsmovie3": {
   "first_seen": "2026-12-23T18:08:06+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/theangrybirdsmovie3.jpg",
    "post_url": "https://t.me/Century_Cinema/2396",
@@ -1260,13 +1261,13 @@
  },
  "thehungergamessunriseonthereaping": {
   "first_seen": "2026-12-30T19:10:55+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/thehungergamessunriseonthereaping.jpg",
-   "post_url": "https://t.me/Century_Cinema/2396",
-   "posted_at": "2026-12-30T19:10:55+00:00"
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00"
   },
-  "title": "THE HUNGER GAMES : SUNRISE ON THE REAPING",
+  "title": "The Hunger Games: Sunrise on the Reaping",
   "tmdb": {
    "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
    "certification": "PG-13",
@@ -1289,11 +1290,11 @@
  },
  "themanwiththebag": {
   "first_seen": "2026-12-03T20:06:09+00:00",
-  "last_seen": "2026-12-29T22:59:39+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/themanwiththebag.jpg",
-   "post_url": "https://t.me/chewatacinema/114",
-   "posted_at": "2026-12-27T16:53:10+00:00"
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00"
   },
   "title": "The Man with the Bag",
   "tmdb": {
@@ -1376,11 +1377,11 @@
  },
  "thunderbolts": {
   "first_seen": "2026-12-13T20:41:43+00:00",
-  "last_seen": "2026-12-31T22:53:11+03:00",
+  "last_seen": "2027-01-01T09:59:02+03:00",
   "thumbnail": {
    "image": "films/thunderbolts.jpg",
-   "post_url": "https://t.me/chewatacinema/114",
-   "posted_at": "2026-12-27T16:53:10+00:00"
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00"
   },
   "title": "Thunderbolts*",
   "tmdb": {

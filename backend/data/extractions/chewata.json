@@ -1,6 +1,6 @@
 {
  "cinema_id": "chewata",
- "last_checked": "2026-12-31T22:53:11+03:00",
+ "last_checked": "2027-01-01T09:59:02+03:00",
  "last_error": null,
  "posters": {
   "100-0": {
@@ -1583,6 +1583,177 @@
      "language": null,
      "price_birr": null,
      "time": "13:30"
+    }
+   ],
+   "status": "ok"
+  },
+  "115-0": {
+   "attempts": 1,
+   "error": null,
+   "first_attempt_at": "2027-01-01T09:59:10+03:00",
+   "image": "posters/chewata/115-0.jpg",
+   "index": 0,
+   "model": "gemini-flash-latest",
+   "notes": null,
+   "post_id": 115,
+   "post_url": "https://t.me/chewatacinema/115",
+   "posted_at": "2026-12-31T20:27:26+00:00",
+   "processed_at": "2027-01-01T09:59:10+03:00",
+   "rejected": [],
+   "showtimes": [
+    {
+     "confidence": 1.0,
+     "date": "2027-01-01",
+     "film_title": "The Hunger Games: Sunrise on the Reaping",
+     "film_title_latin": "The Hunger Games: Sunrise on the Reaping",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-02",
+     "film_title": "The Hunger Games: Sunrise on the Reaping",
+     "film_title_latin": "The Hunger Games: Sunrise on the Reaping",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-03",
+     "film_title": "The Hunger Games: Sunrise on the Reaping",
+     "film_title_latin": "The Hunger Games: Sunrise on the Reaping",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-03",
+     "film_title": "The Hunger Games: Sunrise on the Reaping",
+     "film_title_latin": "The Hunger Games: Sunrise on the Reaping",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "13:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-01",
+     "film_title": "Ebenezer: A Christmas Carol",
+     "film_title_latin": "Ebenezer: A Christmas Carol",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "15:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-02",
+     "film_title": "Ebenezer: A Christmas Carol",
+     "film_title_latin": "Ebenezer: A Christmas Carol",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-01",
+     "film_title": "Club Kid",
+     "film_title_latin": "Club Kid",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-02",
+     "film_title": "Thunderbolts*",
+     "film_title_latin": "Thunderbolts*",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-03",
+     "film_title": "Thunderbolts*",
+     "film_title_latin": "Thunderbolts*",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "13:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-02",
+     "film_title": "The Man with the Bag",
+     "film_title_latin": "The Man with the Bag",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "13:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-03",
+     "film_title": "The Man with the Bag",
+     "film_title_latin": "The Man with the Bag",
+     "format": null,
+     "hall": "C1",
+     "language": null,
+     "price_birr": null,
+     "time": "18:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-01",
+     "film_title": "Dune: Part One",
+     "film_title_latin": "Dune: Part One",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "13:30"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-01",
+     "film_title": "Dune: Part Two",
+     "film_title_latin": "Dune: Part Two",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
+    },
+    {
+     "confidence": 1.0,
+     "date": "2027-01-03",
+     "film_title": "Addis Video Art Festival",
+     "film_title_latin": "Addis Video Art Festival",
+     "format": null,
+     "hall": "VIP",
+     "language": null,
+     "price_birr": null,
+     "time": "17:00"
     }
    ],
    "status": "ok"
